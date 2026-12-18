@@ -1,0 +1,112 @@
+{
+  "Comment": "Shaadi Seating Solver — 8 Rust SA + 1 Python CP-SAT in Parallel",
+  "QueryLanguage": "JSONPath",
+  "StartAt": "ValidateAndGroup",
+  "States": {
+    "ValidateAndGroup": {
+      "Type": "Task",
+      "Resource": "${ValidateFnArn}",
+      "ResultPath": "$.validation",
+      "Retry": [
+        {
+          "ErrorEquals": ["Lambda.ServiceException", "Lambda.TooManyRequestsException"],
+          "IntervalSeconds": 1,
+          "MaxAttempts": 2,
+          "BackoffRate": 1.5
+        }
+      ],
+      "Next": "ParallelSolvers"
+    },
+    "ParallelSolvers": {
+      "Type": "Parallel",
+      "ResultPath": "$.solverBranches",
+      "Branches": [
+        {
+          "StartAt": "RustFanOut",
+          "States": {
+            "RustFanOut": {
+              "Type": "Map",
+              "ItemsPath": "$.validation.workerConfigs",
+              "MaxConcurrency": 8,
+              "ItemSelector": {
+                "problemRef.$": "$.validation.problemRef",
+                "workerConfig.$": "$$.Map.Item.Value"
+              },
+              "ItemProcessor": {
+                "ProcessorConfig": { "Mode": "INLINE" },
+                "StartAt": "RunRustWorker",
+                "States": {
+                  "RunRustWorker": {
+                    "Type": "Task",
+                    "Resource": "${RustSolverFnArn}",
+                    "TimeoutSeconds": 5,
+                    "Catch": [
+                      {
+                        "ErrorEquals": ["States.ALL"],
+                        "ResultPath": "$.errorInfo",
+                        "Next": "RustFallback"
+                      }
+                    ],
+                    "End": true
+                  },
+                  "RustFallback": {
+                    "Type": "Pass",
+                    "Parameters": {
+                      "workerId": "rust-failed",
+                      "engine": "rust-sa",
+                      "skipped": true,
+                      "assignment": [],
+                      "error.$": "$.errorInfo.Cause"
+                    },
+                    "End": true
+                  }
+                }
+              },
+              "End": true
+            }
+          }
+        },
+        {
+          "StartAt": "RunPythonCpSatBackup",
+          "States": {
+            "RunPythonCpSatBackup": {
+              "Type": "Task",
+              "Resource": "${CpSatSolverFnArn}",
+              "TimeoutSeconds": 6,
+              "Parameters": {
+                "problemRef.$": "$.validation.problemRef",
+                "workerConfig.$": "$.validation.cpsatConfig"
+              },
+              "Catch": [
+                {
+                  "ErrorEquals": ["States.ALL"],
+                  "ResultPath": "$.errorInfo",
+                  "Next": "CpSatFallback"
+                }
+              ],
+              "End": true
+            },
+            "CpSatFallback": {
+              "Type": "Pass",
+              "Parameters": {
+                "workerId": "cpsat-backup",
+                "engine": "python-cpsat",
+                "skipped": true,
+                "assignment": [],
+                "error.$": "$.errorInfo.Cause"
+              },
+              "End": true
+            }
+          }
+        }
+      ],
+      "Next": "RankAndExplain"
+    },
+    "RankAndExplain": {
+      "Type": "Task",
+      "Resource": "${RankFnArn}",
+      "InputPath": "$",
+      "End": true
+    }
+  }
+}
