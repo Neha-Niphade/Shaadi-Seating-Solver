@@ -1,6 +1,5 @@
 import { fetchAuthSession } from "aws-amplify/auth";
 import type {
-  ParsedNotesResponse,
   SolveRequest,
   SolveResponse,
   WeddingRecord,
@@ -43,16 +42,9 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
   return data as T;
 }
 
-/** Calls POST /solve -> Synchronous Express Step Functions (8 Rust + 1 OR-Tools CP-SAT). */
+/** Calls POST /solve -> Synchronous Express Step Functions (8 Rust SA + 1 OR-Tools CP-SAT). */
 export const runSolve = (payload: SolveRequest) =>
   request<SolveResponse>("/solve", { method: "POST", body: JSON.stringify(payload) });
-
-/** Calls POST /ai/parse-notes -> Amazon Bedrock Nova Micro Hinglish extractor. */
-export const parseWeddingNotes = (notes: string, guestNames: string[]) =>
-  request<ParsedNotesResponse>("/ai/parse-notes", {
-    method: "POST",
-    body: JSON.stringify({ notes, guestNames }),
-  });
 
 /** DynamoDB Wedding CRUD wrappers. */
 export const listWeddings = () => request<{ weddings: WeddingRecord[] }>("/weddings");
