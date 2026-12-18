@@ -1,0 +1,18 @@
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - npm ci --legacy-peer-deps || npm install --legacy-peer-deps
+        - test -n "$AMPLIFY_OUTPUTS_B64" || (echo "Missing AMPLIFY_OUTPUTS_B64 env var" && exit 1)
+        - echo "$AMPLIFY_OUTPUTS_B64" | tr -d '[:space:]' | base64 -d > amplify_outputs.json
+    build:
+      commands:
+        - npm run build
+  artifacts:
+    baseDirectory: dist
+    files:
+      - '**/*'
+  cache:
+    paths:
+      - node_modules/**/*
