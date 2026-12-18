@@ -1,0 +1,5393 @@
+{
+  "weddingId": "demo-shaadi-400",
+  "title": "Demo Grand Shaadi (400 Guests / 50 Tables)",
+  "hall": {
+    "hall": {
+      "width": 40,
+      "height": 30
+    },
+    "zones": {
+      "food": {
+        "x": 38,
+        "y": 15
+      },
+      "stage": {
+        "x": 20,
+        "y": 2
+      },
+      "dj": {
+        "x": 4,
+        "y": 5
+      },
+      "exit": {
+        "x": 38,
+        "y": 28
+      }
+    },
+    "tables": [
+      {
+        "id": "T1",
+        "x": 3.5,
+        "y": 7.0,
+        "capacity": 8,
+        "tags": [
+          "near_dj",
+          "young_vibe"
+        ]
+      },
+      {
+        "id": "T2",
+        "x": 7.15,
+        "y": 7.0,
+        "capacity": 8,
+        "tags": [
+          "near_dj",
+          "young_vibe"
+        ]
+      },
+      {
+        "id": "T3",
+        "x": 10.8,
+        "y": 7.0,
+        "capacity": 8,
+        "tags": [
+          "near_dj",
+          "young_vibe"
+        ]
+      },
+      {
+        "id": "T4",
+        "x": 14.45,
+        "y": 7.0,
+        "capacity": 8,
+        "tags": [
+          "near_dj",
+          "young_vibe"
+        ]
+      },
+      {
+        "id": "T5",
+        "x": 18.1,
+        "y": 7.0,
+        "capacity": 8,
+        "tags": []
+      },
+      {
+        "id": "T6",
+        "x": 21.75,
+        "y": 7.0,
+        "capacity": 8,
+        "tags": []
+      },
+      {
+        "id": "T7",
+        "x": 25.4,
+        "y": 7.0,
+        "capacity": 8,
+        "tags": [
+          "quiet"
+        ]
+      },
+      {
+        "id": "T8",
+        "x": 29.05,
+        "y": 7.0,
+        "capacity": 8,
+        "tags": [
+          "near_food",
+          "quiet"
+        ]
+      },
+      {
+        "id": "T9",
+        "x": 32.7,
+        "y": 7.0,
+        "capacity": 8,
+        "tags": [
+          "near_food",
+          "quiet"
+        ]
+      },
+      {
+        "id": "T10",
+        "x": 36.35,
+        "y": 7.0,
+        "capacity": 8,
+        "tags": [
+          "near_food",
+          "quiet"
+        ]
+      },
+      {
+        "id": "T11",
+        "x": 3.5,
+        "y": 11.8,
+        "capacity": 8,
+        "tags": [
+          "near_dj",
+          "young_vibe"
+        ]
+      },
+      {
+        "id": "T12",
+        "x": 7.15,
+        "y": 11.8,
+        "capacity": 8,
+        "tags": [
+          "near_dj",
+          "young_vibe"
+        ]
+      },
+      {
+        "id": "T13",
+        "x": 10.8,
+        "y": 11.8,
+        "capacity": 8,
+        "tags": [
+          "near_dj",
+          "young_vibe"
+        ]
+      },
+      {
+        "id": "T14",
+        "x": 14.45,
+        "y": 11.8,
+        "capacity": 8,
+        "tags": []
+      },
+      {
+        "id": "T15",
+        "x": 18.1,
+        "y": 11.8,
+        "capacity": 8,
+        "tags": []
+      },
+      {
+        "id": "T16",
+        "x": 21.75,
+        "y": 11.8,
+        "capacity": 8,
+        "tags": [
+          "quiet"
+        ]
+      },
+      {
+        "id": "T17",
+        "x": 25.4,
+        "y": 11.8,
+        "capacity": 8,
+        "tags": [
+          "quiet"
+        ]
+      },
+      {
+        "id": "T18",
+        "x": 29.05,
+        "y": 11.8,
+        "capacity": 8,
+        "tags": [
+          "near_food",
+          "quiet"
+        ]
+      },
+      {
+        "id": "T19",
+        "x": 32.7,
+        "y": 11.8,
+        "capacity": 8,
+        "tags": [
+          "near_food",
+          "quiet"
+        ]
+      },
+      {
+        "id": "T20",
+        "x": 36.35,
+        "y": 11.8,
+        "capacity": 8,
+        "tags": [
+          "near_food",
+          "quiet"
+        ]
+      },
+      {
+        "id": "T21",
+        "x": 3.5,
+        "y": 16.6,
+        "capacity": 8,
+        "tags": []
+      },
+      {
+        "id": "T22",
+        "x": 7.15,
+        "y": 16.6,
+        "capacity": 8,
+        "tags": []
+      },
+      {
+        "id": "T23",
+        "x": 10.8,
+        "y": 16.6,
+        "capacity": 8,
+        "tags": []
+      },
+      {
+        "id": "T24",
+        "x": 14.45,
+        "y": 16.6,
+        "capacity": 8,
+        "tags": []
+      },
+      {
+        "id": "T25",
+        "x": 18.1,
+        "y": 16.6,
+        "capacity": 8,
+        "tags": [
+          "quiet"
+        ]
+      },
+      {
+        "id": "T26",
+        "x": 21.75,
+        "y": 16.6,
+        "capacity": 8,
+        "tags": [
+          "quiet"
+        ]
+      },
+      {
+        "id": "T27",
+        "x": 25.4,
+        "y": 16.6,
+        "capacity": 8,
+        "tags": [
+          "quiet"
+        ]
+      },
+      {
+        "id": "T28",
+        "x": 29.05,
+        "y": 16.6,
+        "capacity": 8,
+        "tags": [
+          "near_food",
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      },
+      {
+        "id": "T29",
+        "x": 32.7,
+        "y": 16.6,
+        "capacity": 8,
+        "tags": [
+          "near_food",
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      },
+      {
+        "id": "T30",
+        "x": 36.35,
+        "y": 16.6,
+        "capacity": 8,
+        "tags": [
+          "near_food",
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      },
+      {
+        "id": "T31",
+        "x": 3.5,
+        "y": 21.4,
+        "capacity": 8,
+        "tags": []
+      },
+      {
+        "id": "T32",
+        "x": 7.15,
+        "y": 21.4,
+        "capacity": 8,
+        "tags": []
+      },
+      {
+        "id": "T33",
+        "x": 10.8,
+        "y": 21.4,
+        "capacity": 8,
+        "tags": []
+      },
+      {
+        "id": "T34",
+        "x": 14.45,
+        "y": 21.4,
+        "capacity": 8,
+        "tags": [
+          "quiet"
+        ]
+      },
+      {
+        "id": "T35",
+        "x": 18.1,
+        "y": 21.4,
+        "capacity": 8,
+        "tags": [
+          "quiet"
+        ]
+      },
+      {
+        "id": "T36",
+        "x": 21.75,
+        "y": 21.4,
+        "capacity": 8,
+        "tags": [
+          "quiet"
+        ]
+      },
+      {
+        "id": "T37",
+        "x": 25.4,
+        "y": 21.4,
+        "capacity": 8,
+        "tags": [
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      },
+      {
+        "id": "T38",
+        "x": 29.05,
+        "y": 21.4,
+        "capacity": 8,
+        "tags": [
+          "near_food",
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      },
+      {
+        "id": "T39",
+        "x": 32.7,
+        "y": 21.4,
+        "capacity": 8,
+        "tags": [
+          "near_food",
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      },
+      {
+        "id": "T40",
+        "x": 36.35,
+        "y": 21.4,
+        "capacity": 8,
+        "tags": [
+          "near_food",
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      },
+      {
+        "id": "T41",
+        "x": 3.5,
+        "y": 26.2,
+        "capacity": 8,
+        "tags": [
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      },
+      {
+        "id": "T42",
+        "x": 7.15,
+        "y": 26.2,
+        "capacity": 8,
+        "tags": [
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      },
+      {
+        "id": "T43",
+        "x": 10.8,
+        "y": 26.2,
+        "capacity": 8,
+        "tags": [
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      },
+      {
+        "id": "T44",
+        "x": 14.45,
+        "y": 26.2,
+        "capacity": 8,
+        "tags": [
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      },
+      {
+        "id": "T45",
+        "x": 18.1,
+        "y": 26.2,
+        "capacity": 8,
+        "tags": [
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      },
+      {
+        "id": "T46",
+        "x": 21.75,
+        "y": 26.2,
+        "capacity": 8,
+        "tags": [
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      },
+      {
+        "id": "T47",
+        "x": 25.4,
+        "y": 26.2,
+        "capacity": 8,
+        "tags": [
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      },
+      {
+        "id": "T48",
+        "x": 29.05,
+        "y": 26.2,
+        "capacity": 8,
+        "tags": [
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      },
+      {
+        "id": "T49",
+        "x": 32.7,
+        "y": 26.2,
+        "capacity": 8,
+        "tags": [
+          "near_food",
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      },
+      {
+        "id": "T50",
+        "x": 36.35,
+        "y": 26.2,
+        "capacity": 8,
+        "tags": [
+          "near_food",
+          "quiet",
+          "easy_exit",
+          "ground"
+        ]
+      }
+    ]
+  },
+  "guests": [
+    {
+      "id": "G001",
+      "name": "Uncle Ramesh",
+      "ageGroup": "adult",
+      "age": 56,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G002",
+      "name": "Uncle Suresh",
+      "ageGroup": "adult",
+      "age": 58,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G003",
+      "name": "Dadi Ji",
+      "ageGroup": "elderly",
+      "age": 78,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [
+        "near_food",
+        "quiet",
+        "easy_exit"
+      ],
+      "coupleWith": "G004",
+      "mustSitWith": null
+    },
+    {
+      "id": "G004",
+      "name": "Dada Ji",
+      "ageGroup": "elderly",
+      "age": 81,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [
+        "near_food",
+        "quiet",
+        "wheelchair"
+      ],
+      "coupleWith": "G003",
+      "mustSitWith": null
+    },
+    {
+      "id": "G005",
+      "name": "Bua Ji",
+      "ageGroup": "adult",
+      "age": 54,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G006",
+      "name": "Sharma Aunty",
+      "ageGroup": "adult",
+      "age": 52,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G007",
+      "name": "Priya Verma",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G008",
+      "mustSitWith": null
+    },
+    {
+      "id": "G008",
+      "name": "Rohit Verma",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G007",
+      "mustSitWith": null
+    },
+    {
+      "id": "G009",
+      "name": "Aarav (Age 4)",
+      "ageGroup": "kid",
+      "age": 4,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G007"
+    },
+    {
+      "id": "G010",
+      "name": "JointFam Mahesh Patel",
+      "ageGroup": "adult",
+      "age": 28,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G011",
+      "mustSitWith": null
+    },
+    {
+      "id": "G011",
+      "name": "JointFam Radha Patel",
+      "ageGroup": "adult",
+      "age": 30,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G012",
+      "mustSitWith": null
+    },
+    {
+      "id": "G012",
+      "name": "JointFam Mahesh Nair",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G013",
+      "mustSitWith": null
+    },
+    {
+      "id": "G013",
+      "name": "JointFam Shweta Patel",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G014",
+      "mustSitWith": null
+    },
+    {
+      "id": "G014",
+      "name": "JointFam Mohit Patel",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G015",
+      "mustSitWith": null
+    },
+    {
+      "id": "G015",
+      "name": "JointFam Bhavna Gupta",
+      "ageGroup": "adult",
+      "age": 38,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G016",
+      "mustSitWith": null
+    },
+    {
+      "id": "G016",
+      "name": "JointFam Mohit Patel",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G017",
+      "mustSitWith": null
+    },
+    {
+      "id": "G017",
+      "name": "JointFam Priya Patel",
+      "ageGroup": "adult",
+      "age": 42,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G018",
+      "mustSitWith": null
+    },
+    {
+      "id": "G018",
+      "name": "JointFam Mahesh Patel",
+      "ageGroup": "adult",
+      "age": 44,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G019",
+      "mustSitWith": null
+    },
+    {
+      "id": "G019",
+      "name": "JointFam Kavita Patel",
+      "ageGroup": "adult",
+      "age": 46,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G018",
+      "mustSitWith": null
+    },
+    {
+      "id": "G020",
+      "name": "Grandma Varsha Mehta",
+      "ageGroup": "elderly",
+      "age": 80,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [
+        "near_food",
+        "quiet",
+        "wheelchair"
+      ],
+      "coupleWith": "G021",
+      "mustSitWith": null
+    },
+    {
+      "id": "G021",
+      "name": "Grandpa Anil Mehta",
+      "ageGroup": "elderly",
+      "age": 81,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G020",
+      "mustSitWith": null
+    },
+    {
+      "id": "G022",
+      "name": "Grandma Bhavna Patel",
+      "ageGroup": "elderly",
+      "age": 70,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [
+        "near_food",
+        "quiet",
+        "wheelchair"
+      ],
+      "coupleWith": "G023",
+      "mustSitWith": null
+    },
+    {
+      "id": "G023",
+      "name": "Grandpa Deepak Patel",
+      "ageGroup": "elderly",
+      "age": 79,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G022",
+      "mustSitWith": null
+    },
+    {
+      "id": "G024",
+      "name": "Grandma Komal Verma",
+      "ageGroup": "elderly",
+      "age": 77,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [
+        "near_food",
+        "quiet",
+        "wheelchair"
+      ],
+      "coupleWith": "G025",
+      "mustSitWith": null
+    },
+    {
+      "id": "G025",
+      "name": "Grandpa Ramesh Deshmukh",
+      "ageGroup": "elderly",
+      "age": 81,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G024",
+      "mustSitWith": null
+    },
+    {
+      "id": "G026",
+      "name": "Grandma Sonal Mehta",
+      "ageGroup": "elderly",
+      "age": 83,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [
+        "near_food",
+        "quiet",
+        "wheelchair"
+      ],
+      "coupleWith": "G027",
+      "mustSitWith": null
+    },
+    {
+      "id": "G027",
+      "name": "Grandpa Mahesh Mehta",
+      "ageGroup": "elderly",
+      "age": 85,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G026",
+      "mustSitWith": null
+    },
+    {
+      "id": "G028",
+      "name": "Grandma Radha Patel",
+      "ageGroup": "elderly",
+      "age": 81,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G029",
+      "mustSitWith": null
+    },
+    {
+      "id": "G029",
+      "name": "Grandpa Mohit Gupta",
+      "ageGroup": "elderly",
+      "age": 86,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G028",
+      "mustSitWith": null
+    },
+    {
+      "id": "G030",
+      "name": "Grandma Priya Deshmukh",
+      "ageGroup": "elderly",
+      "age": 72,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G031",
+      "mustSitWith": null
+    },
+    {
+      "id": "G031",
+      "name": "Grandpa Suresh Tiwari",
+      "ageGroup": "elderly",
+      "age": 73,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G030",
+      "mustSitWith": null
+    },
+    {
+      "id": "G032",
+      "name": "Grandma Sonal Gupta",
+      "ageGroup": "elderly",
+      "age": 83,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G033",
+      "mustSitWith": null
+    },
+    {
+      "id": "G033",
+      "name": "Grandpa Arjun Verma",
+      "ageGroup": "elderly",
+      "age": 84,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G032",
+      "mustSitWith": null
+    },
+    {
+      "id": "G034",
+      "name": "Grandma Pallavi Tiwari",
+      "ageGroup": "elderly",
+      "age": 76,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G035",
+      "mustSitWith": null
+    },
+    {
+      "id": "G035",
+      "name": "Grandpa Siddharth Mehta",
+      "ageGroup": "elderly",
+      "age": 79,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G034",
+      "mustSitWith": null
+    },
+    {
+      "id": "G036",
+      "name": "Grandma Kiran Deshmukh",
+      "ageGroup": "elderly",
+      "age": 83,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G037",
+      "mustSitWith": null
+    },
+    {
+      "id": "G037",
+      "name": "Grandpa Sumit Deshmukh",
+      "ageGroup": "elderly",
+      "age": 79,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G036",
+      "mustSitWith": null
+    },
+    {
+      "id": "G038",
+      "name": "Grandma Priya Verma",
+      "ageGroup": "elderly",
+      "age": 82,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G039",
+      "mustSitWith": null
+    },
+    {
+      "id": "G039",
+      "name": "Grandpa Harsh Deshmukh",
+      "ageGroup": "elderly",
+      "age": 76,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G038",
+      "mustSitWith": null
+    },
+    {
+      "id": "G040",
+      "name": "Grandma Pallavi Verma",
+      "ageGroup": "elderly",
+      "age": 84,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G041",
+      "mustSitWith": null
+    },
+    {
+      "id": "G041",
+      "name": "Grandpa Pranav Tiwari",
+      "ageGroup": "elderly",
+      "age": 71,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G040",
+      "mustSitWith": null
+    },
+    {
+      "id": "G042",
+      "name": "Grandma Geeta Verma",
+      "ageGroup": "elderly",
+      "age": 71,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G043",
+      "mustSitWith": null
+    },
+    {
+      "id": "G043",
+      "name": "Grandpa Dev Verma",
+      "ageGroup": "elderly",
+      "age": 86,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G042",
+      "mustSitWith": null
+    },
+    {
+      "id": "G044",
+      "name": "Grandma Komal Joshi",
+      "ageGroup": "elderly",
+      "age": 81,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G045",
+      "mustSitWith": null
+    },
+    {
+      "id": "G045",
+      "name": "Grandpa Deepak Verma",
+      "ageGroup": "elderly",
+      "age": 72,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G044",
+      "mustSitWith": null
+    },
+    {
+      "id": "G046",
+      "name": "Grandma Divya Verma",
+      "ageGroup": "elderly",
+      "age": 74,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G047",
+      "mustSitWith": null
+    },
+    {
+      "id": "G047",
+      "name": "Grandpa Deepak Joshi",
+      "ageGroup": "elderly",
+      "age": 84,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G046",
+      "mustSitWith": null
+    },
+    {
+      "id": "G048",
+      "name": "Grandma Anita Sharma",
+      "ageGroup": "elderly",
+      "age": 70,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G049",
+      "mustSitWith": null
+    },
+    {
+      "id": "G049",
+      "name": "Grandpa Gaurav Patel",
+      "ageGroup": "elderly",
+      "age": 73,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G048",
+      "mustSitWith": null
+    },
+    {
+      "id": "G050",
+      "name": "Grandma Sunita Kulkarni",
+      "ageGroup": "elderly",
+      "age": 79,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G051",
+      "mustSitWith": null
+    },
+    {
+      "id": "G051",
+      "name": "Grandpa Rohan Gupta",
+      "ageGroup": "elderly",
+      "age": 85,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G050",
+      "mustSitWith": null
+    },
+    {
+      "id": "G052",
+      "name": "Grandma Nisha Joshi",
+      "ageGroup": "elderly",
+      "age": 72,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G053",
+      "mustSitWith": null
+    },
+    {
+      "id": "G053",
+      "name": "Grandpa Gaurav Tiwari",
+      "ageGroup": "elderly",
+      "age": 79,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G052",
+      "mustSitWith": null
+    },
+    {
+      "id": "G054",
+      "name": "Grandma Sonal Sharma",
+      "ageGroup": "elderly",
+      "age": 72,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G055",
+      "mustSitWith": null
+    },
+    {
+      "id": "G055",
+      "name": "Grandpa Mohit Sharma",
+      "ageGroup": "elderly",
+      "age": 83,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [
+        "near_food",
+        "quiet"
+      ],
+      "coupleWith": "G054",
+      "mustSitWith": null
+    },
+    {
+      "id": "G056",
+      "name": "Radha Mehta",
+      "ageGroup": "adult",
+      "age": 29,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G057",
+      "mustSitWith": null
+    },
+    {
+      "id": "G057",
+      "name": "Mahesh Patel",
+      "ageGroup": "adult",
+      "age": 31,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G056",
+      "mustSitWith": null
+    },
+    {
+      "id": "G058",
+      "name": "Mahesh (Age 4)",
+      "ageGroup": "kid",
+      "age": 4,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G056"
+    },
+    {
+      "id": "G059",
+      "name": "Priya Verma",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G060",
+      "mustSitWith": null
+    },
+    {
+      "id": "G060",
+      "name": "Nitin Verma",
+      "ageGroup": "adult",
+      "age": 37,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G059",
+      "mustSitWith": null
+    },
+    {
+      "id": "G061",
+      "name": "Vijay (Age 7)",
+      "ageGroup": "kid",
+      "age": 7,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G059"
+    },
+    {
+      "id": "G062",
+      "name": "Komal Sharma",
+      "ageGroup": "adult",
+      "age": 41,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G063",
+      "mustSitWith": null
+    },
+    {
+      "id": "G063",
+      "name": "Aarav Sharma",
+      "ageGroup": "adult",
+      "age": 38,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G062",
+      "mustSitWith": null
+    },
+    {
+      "id": "G064",
+      "name": "Karan (Age 9)",
+      "ageGroup": "kid",
+      "age": 9,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G062"
+    },
+    {
+      "id": "G065",
+      "name": "Komal Patel",
+      "ageGroup": "adult",
+      "age": 39,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G066",
+      "mustSitWith": null
+    },
+    {
+      "id": "G066",
+      "name": "Ajay Patel",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G065",
+      "mustSitWith": null
+    },
+    {
+      "id": "G067",
+      "name": "Rajesh (Age 7)",
+      "ageGroup": "kid",
+      "age": 7,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G065"
+    },
+    {
+      "id": "G068",
+      "name": "Sunita Kulkarni",
+      "ageGroup": "adult",
+      "age": 42,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": "G069",
+      "mustSitWith": null
+    },
+    {
+      "id": "G069",
+      "name": "Suresh Kulkarni",
+      "ageGroup": "adult",
+      "age": 42,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": "G068",
+      "mustSitWith": null
+    },
+    {
+      "id": "G070",
+      "name": "Nisha (Age 4)",
+      "ageGroup": "kid",
+      "age": 4,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G068"
+    },
+    {
+      "id": "G071",
+      "name": "Pallavi Kulkarni",
+      "ageGroup": "adult",
+      "age": 29,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": "G072",
+      "mustSitWith": null
+    },
+    {
+      "id": "G072",
+      "name": "Rohan Kulkarni",
+      "ageGroup": "adult",
+      "age": 33,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": "G071",
+      "mustSitWith": null
+    },
+    {
+      "id": "G073",
+      "name": "Pooja (Age 9)",
+      "ageGroup": "kid",
+      "age": 9,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G071"
+    },
+    {
+      "id": "G074",
+      "name": "Varsha Mehta",
+      "ageGroup": "adult",
+      "age": 33,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G075",
+      "mustSitWith": null
+    },
+    {
+      "id": "G075",
+      "name": "Karan Joshi",
+      "ageGroup": "adult",
+      "age": 43,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G074",
+      "mustSitWith": null
+    },
+    {
+      "id": "G076",
+      "name": "Aarav (Age 4)",
+      "ageGroup": "kid",
+      "age": 4,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G074"
+    },
+    {
+      "id": "G077",
+      "name": "Neha Patel",
+      "ageGroup": "adult",
+      "age": 33,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G078",
+      "mustSitWith": null
+    },
+    {
+      "id": "G078",
+      "name": "Dev Patel",
+      "ageGroup": "adult",
+      "age": 42,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G077",
+      "mustSitWith": null
+    },
+    {
+      "id": "G079",
+      "name": "Anita (Age 6)",
+      "ageGroup": "kid",
+      "age": 6,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G077"
+    },
+    {
+      "id": "G080",
+      "name": "Neha Verma",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G081",
+      "mustSitWith": null
+    },
+    {
+      "id": "G081",
+      "name": "Dev Verma",
+      "ageGroup": "adult",
+      "age": 42,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G080",
+      "mustSitWith": null
+    },
+    {
+      "id": "G082",
+      "name": "Pooja (Age 9)",
+      "ageGroup": "kid",
+      "age": 9,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G080"
+    },
+    {
+      "id": "G083",
+      "name": "Sneha Verma",
+      "ageGroup": "adult",
+      "age": 30,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G084",
+      "mustSitWith": null
+    },
+    {
+      "id": "G084",
+      "name": "Dev Verma",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G083",
+      "mustSitWith": null
+    },
+    {
+      "id": "G085",
+      "name": "Geeta (Age 3)",
+      "ageGroup": "kid",
+      "age": 3,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G083"
+    },
+    {
+      "id": "G086",
+      "name": "Seema Deshmukh",
+      "ageGroup": "adult",
+      "age": 37,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G087",
+      "mustSitWith": null
+    },
+    {
+      "id": "G087",
+      "name": "Sanjay Joshi",
+      "ageGroup": "adult",
+      "age": 38,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G086",
+      "mustSitWith": null
+    },
+    {
+      "id": "G088",
+      "name": "Karan (Age 2)",
+      "ageGroup": "kid",
+      "age": 2,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G086"
+    },
+    {
+      "id": "G089",
+      "name": "Nisha Patel",
+      "ageGroup": "adult",
+      "age": 38,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G090",
+      "mustSitWith": null
+    },
+    {
+      "id": "G090",
+      "name": "Sunil Sharma",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G089",
+      "mustSitWith": null
+    },
+    {
+      "id": "G091",
+      "name": "Seema (Age 6)",
+      "ageGroup": "kid",
+      "age": 6,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G089"
+    },
+    {
+      "id": "G092",
+      "name": "Ritu Joshi",
+      "ageGroup": "adult",
+      "age": 35,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G093",
+      "mustSitWith": null
+    },
+    {
+      "id": "G093",
+      "name": "Aarav Joshi",
+      "ageGroup": "adult",
+      "age": 30,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G092",
+      "mustSitWith": null
+    },
+    {
+      "id": "G094",
+      "name": "Ajay (Age 3)",
+      "ageGroup": "kid",
+      "age": 3,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G092"
+    },
+    {
+      "id": "G095",
+      "name": "Radha Joshi",
+      "ageGroup": "adult",
+      "age": 38,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G096",
+      "mustSitWith": null
+    },
+    {
+      "id": "G096",
+      "name": "Rajesh Joshi",
+      "ageGroup": "adult",
+      "age": 35,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G095",
+      "mustSitWith": null
+    },
+    {
+      "id": "G097",
+      "name": "Nitin (Age 3)",
+      "ageGroup": "kid",
+      "age": 3,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G095"
+    },
+    {
+      "id": "G098",
+      "name": "Anita Verma",
+      "ageGroup": "adult",
+      "age": 42,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G099",
+      "mustSitWith": null
+    },
+    {
+      "id": "G099",
+      "name": "Anil Verma",
+      "ageGroup": "adult",
+      "age": 30,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G098",
+      "mustSitWith": null
+    },
+    {
+      "id": "G100",
+      "name": "Mahesh (Age 6)",
+      "ageGroup": "kid",
+      "age": 6,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G098"
+    },
+    {
+      "id": "G101",
+      "name": "Priya Sharma",
+      "ageGroup": "adult",
+      "age": 30,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G102",
+      "mustSitWith": null
+    },
+    {
+      "id": "G102",
+      "name": "Sanjay Sharma",
+      "ageGroup": "adult",
+      "age": 44,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G101",
+      "mustSitWith": null
+    },
+    {
+      "id": "G103",
+      "name": "Ajay (Age 5)",
+      "ageGroup": "kid",
+      "age": 5,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G101"
+    },
+    {
+      "id": "G104",
+      "name": "Shweta Verma",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G105",
+      "mustSitWith": null
+    },
+    {
+      "id": "G105",
+      "name": "Gaurav Verma",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G104",
+      "mustSitWith": null
+    },
+    {
+      "id": "G106",
+      "name": "Vijay (Age 9)",
+      "ageGroup": "kid",
+      "age": 9,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G104"
+    },
+    {
+      "id": "G107",
+      "name": "Shweta Gupta",
+      "ageGroup": "adult",
+      "age": 39,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": "G108",
+      "mustSitWith": null
+    },
+    {
+      "id": "G108",
+      "name": "Mahesh Gupta",
+      "ageGroup": "adult",
+      "age": 43,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": "G107",
+      "mustSitWith": null
+    },
+    {
+      "id": "G109",
+      "name": "Ritu (Age 5)",
+      "ageGroup": "kid",
+      "age": 5,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G107"
+    },
+    {
+      "id": "G110",
+      "name": "Pooja Deshmukh",
+      "ageGroup": "adult",
+      "age": 29,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G111",
+      "mustSitWith": null
+    },
+    {
+      "id": "G111",
+      "name": "Deepak Sharma",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G110",
+      "mustSitWith": null
+    },
+    {
+      "id": "G112",
+      "name": "Kiran (Age 8)",
+      "ageGroup": "kid",
+      "age": 8,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G110"
+    },
+    {
+      "id": "G113",
+      "name": "Bhavna Verma",
+      "ageGroup": "adult",
+      "age": 33,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G114",
+      "mustSitWith": null
+    },
+    {
+      "id": "G114",
+      "name": "Karan Verma",
+      "ageGroup": "adult",
+      "age": 44,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G113",
+      "mustSitWith": null
+    },
+    {
+      "id": "G115",
+      "name": "Suresh (Age 6)",
+      "ageGroup": "kid",
+      "age": 6,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G113"
+    },
+    {
+      "id": "G116",
+      "name": "Sneha Deshmukh",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G117",
+      "mustSitWith": null
+    },
+    {
+      "id": "G117",
+      "name": "Mahesh Deshmukh",
+      "ageGroup": "adult",
+      "age": 31,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G116",
+      "mustSitWith": null
+    },
+    {
+      "id": "G118",
+      "name": "Arjun (Age 7)",
+      "ageGroup": "kid",
+      "age": 7,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G116"
+    },
+    {
+      "id": "G119",
+      "name": "Radha Sharma",
+      "ageGroup": "adult",
+      "age": 39,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G120",
+      "mustSitWith": null
+    },
+    {
+      "id": "G120",
+      "name": "Vijay Sharma",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G119",
+      "mustSitWith": null
+    },
+    {
+      "id": "G121",
+      "name": "Sonal (Age 4)",
+      "ageGroup": "kid",
+      "age": 4,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G119"
+    },
+    {
+      "id": "G122",
+      "name": "Sonal Joshi",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G123",
+      "mustSitWith": null
+    },
+    {
+      "id": "G123",
+      "name": "Karan Joshi",
+      "ageGroup": "adult",
+      "age": 42,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G122",
+      "mustSitWith": null
+    },
+    {
+      "id": "G124",
+      "name": "Anil (Age 7)",
+      "ageGroup": "kid",
+      "age": 7,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G122"
+    },
+    {
+      "id": "G125",
+      "name": "Priya Joshi",
+      "ageGroup": "adult",
+      "age": 37,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G126",
+      "mustSitWith": null
+    },
+    {
+      "id": "G126",
+      "name": "Sanjay Joshi",
+      "ageGroup": "adult",
+      "age": 44,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G125",
+      "mustSitWith": null
+    },
+    {
+      "id": "G127",
+      "name": "Harsh (Age 10)",
+      "ageGroup": "kid",
+      "age": 10,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G125"
+    },
+    {
+      "id": "G128",
+      "name": "Priya Joshi",
+      "ageGroup": "adult",
+      "age": 37,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G129",
+      "mustSitWith": null
+    },
+    {
+      "id": "G129",
+      "name": "Pranav Joshi",
+      "ageGroup": "adult",
+      "age": 35,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G128",
+      "mustSitWith": null
+    },
+    {
+      "id": "G130",
+      "name": "Anil (Age 5)",
+      "ageGroup": "kid",
+      "age": 5,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G128"
+    },
+    {
+      "id": "G131",
+      "name": "Neha Gupta",
+      "ageGroup": "adult",
+      "age": 39,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": "G132",
+      "mustSitWith": null
+    },
+    {
+      "id": "G132",
+      "name": "Harsh Deshmukh",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": "G131",
+      "mustSitWith": null
+    },
+    {
+      "id": "G133",
+      "name": "Pooja (Age 3)",
+      "ageGroup": "kid",
+      "age": 3,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G131"
+    },
+    {
+      "id": "G134",
+      "name": "Varsha Patel",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G135",
+      "mustSitWith": null
+    },
+    {
+      "id": "G135",
+      "name": "Suresh Tiwari",
+      "ageGroup": "adult",
+      "age": 43,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G134",
+      "mustSitWith": null
+    },
+    {
+      "id": "G136",
+      "name": "Sunil (Age 2)",
+      "ageGroup": "kid",
+      "age": 2,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G134"
+    },
+    {
+      "id": "G137",
+      "name": "Nisha Deshmukh",
+      "ageGroup": "adult",
+      "age": 43,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G138",
+      "mustSitWith": null
+    },
+    {
+      "id": "G138",
+      "name": "Vikram Patel",
+      "ageGroup": "adult",
+      "age": 39,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G137",
+      "mustSitWith": null
+    },
+    {
+      "id": "G139",
+      "name": "Radha (Age 8)",
+      "ageGroup": "kid",
+      "age": 8,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G137"
+    },
+    {
+      "id": "G140",
+      "name": "Neha (Age 6)",
+      "ageGroup": "kid",
+      "age": 6,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G137"
+    },
+    {
+      "id": "G141",
+      "name": "Aarti Deshmukh",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G142",
+      "mustSitWith": null
+    },
+    {
+      "id": "G142",
+      "name": "Vijay Deshmukh",
+      "ageGroup": "adult",
+      "age": 39,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G141",
+      "mustSitWith": null
+    },
+    {
+      "id": "G143",
+      "name": "Ramesh (Age 10)",
+      "ageGroup": "kid",
+      "age": 10,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G141"
+    },
+    {
+      "id": "G144",
+      "name": "Ajay (Age 10)",
+      "ageGroup": "kid",
+      "age": 10,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G141"
+    },
+    {
+      "id": "G145",
+      "name": "Kiran Deshmukh",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G146",
+      "mustSitWith": null
+    },
+    {
+      "id": "G146",
+      "name": "Amit Deshmukh",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G145",
+      "mustSitWith": null
+    },
+    {
+      "id": "G147",
+      "name": "Anil (Age 9)",
+      "ageGroup": "kid",
+      "age": 9,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G145"
+    },
+    {
+      "id": "G148",
+      "name": "Varsha (Age 5)",
+      "ageGroup": "kid",
+      "age": 5,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G145"
+    },
+    {
+      "id": "G149",
+      "name": "Sneha Nair",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G150",
+      "mustSitWith": null
+    },
+    {
+      "id": "G150",
+      "name": "Mohit Sharma",
+      "ageGroup": "adult",
+      "age": 38,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G149",
+      "mustSitWith": null
+    },
+    {
+      "id": "G151",
+      "name": "Priya (Age 3)",
+      "ageGroup": "kid",
+      "age": 3,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G149"
+    },
+    {
+      "id": "G152",
+      "name": "Geeta (Age 9)",
+      "ageGroup": "kid",
+      "age": 9,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G149"
+    },
+    {
+      "id": "G153",
+      "name": "Kavita Deshmukh",
+      "ageGroup": "adult",
+      "age": 41,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G154",
+      "mustSitWith": null
+    },
+    {
+      "id": "G154",
+      "name": "Sumit Deshmukh",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G153",
+      "mustSitWith": null
+    },
+    {
+      "id": "G155",
+      "name": "Gaurav (Age 5)",
+      "ageGroup": "kid",
+      "age": 5,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G153"
+    },
+    {
+      "id": "G156",
+      "name": "Rajesh (Age 9)",
+      "ageGroup": "kid",
+      "age": 9,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G153"
+    },
+    {
+      "id": "G157",
+      "name": "Pooja Gupta",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": "G158",
+      "mustSitWith": null
+    },
+    {
+      "id": "G158",
+      "name": "Amit Gupta",
+      "ageGroup": "adult",
+      "age": 38,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": "G157",
+      "mustSitWith": null
+    },
+    {
+      "id": "G159",
+      "name": "Sumit (Age 6)",
+      "ageGroup": "kid",
+      "age": 6,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G157"
+    },
+    {
+      "id": "G160",
+      "name": "Bhavna (Age 6)",
+      "ageGroup": "kid",
+      "age": 6,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G157"
+    },
+    {
+      "id": "G161",
+      "name": "Seema Tiwari",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G162",
+      "mustSitWith": null
+    },
+    {
+      "id": "G162",
+      "name": "Deepak Sharma",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G161",
+      "mustSitWith": null
+    },
+    {
+      "id": "G163",
+      "name": "Vijay (Age 10)",
+      "ageGroup": "kid",
+      "age": 10,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G161"
+    },
+    {
+      "id": "G164",
+      "name": "Geeta (Age 8)",
+      "ageGroup": "kid",
+      "age": 8,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G161"
+    },
+    {
+      "id": "G165",
+      "name": "Kavita Joshi",
+      "ageGroup": "adult",
+      "age": 44,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G166",
+      "mustSitWith": null
+    },
+    {
+      "id": "G166",
+      "name": "Ajay Joshi",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G165",
+      "mustSitWith": null
+    },
+    {
+      "id": "G167",
+      "name": "Deepak (Age 5)",
+      "ageGroup": "kid",
+      "age": 5,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G165"
+    },
+    {
+      "id": "G168",
+      "name": "Rohan (Age 5)",
+      "ageGroup": "kid",
+      "age": 5,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G165"
+    },
+    {
+      "id": "G169",
+      "name": "Nisha Verma",
+      "ageGroup": "adult",
+      "age": 39,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G170",
+      "mustSitWith": null
+    },
+    {
+      "id": "G170",
+      "name": "Arjun Verma",
+      "ageGroup": "adult",
+      "age": 37,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G169",
+      "mustSitWith": null
+    },
+    {
+      "id": "G171",
+      "name": "Ananya (Age 7)",
+      "ageGroup": "kid",
+      "age": 7,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G169"
+    },
+    {
+      "id": "G172",
+      "name": "Vikram (Age 6)",
+      "ageGroup": "kid",
+      "age": 6,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G169"
+    },
+    {
+      "id": "G173",
+      "name": "Shweta Sharma",
+      "ageGroup": "adult",
+      "age": 31,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G174",
+      "mustSitWith": null
+    },
+    {
+      "id": "G174",
+      "name": "Amit Sharma",
+      "ageGroup": "adult",
+      "age": 39,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G173",
+      "mustSitWith": null
+    },
+    {
+      "id": "G175",
+      "name": "Arjun (Age 9)",
+      "ageGroup": "kid",
+      "age": 9,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G173"
+    },
+    {
+      "id": "G176",
+      "name": "Seema (Age 7)",
+      "ageGroup": "kid",
+      "age": 7,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G173"
+    },
+    {
+      "id": "G177",
+      "name": "Varsha Nair",
+      "ageGroup": "adult",
+      "age": 35,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G178",
+      "mustSitWith": null
+    },
+    {
+      "id": "G178",
+      "name": "Rajesh Deshmukh",
+      "ageGroup": "adult",
+      "age": 33,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G177",
+      "mustSitWith": null
+    },
+    {
+      "id": "G179",
+      "name": "Ananya (Age 6)",
+      "ageGroup": "kid",
+      "age": 6,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G177"
+    },
+    {
+      "id": "G180",
+      "name": "Gaurav (Age 7)",
+      "ageGroup": "kid",
+      "age": 7,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G177"
+    },
+    {
+      "id": "G181",
+      "name": "Geeta Verma",
+      "ageGroup": "adult",
+      "age": 38,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G182",
+      "mustSitWith": null
+    },
+    {
+      "id": "G182",
+      "name": "Nitin Verma",
+      "ageGroup": "adult",
+      "age": 46,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G181",
+      "mustSitWith": null
+    },
+    {
+      "id": "G183",
+      "name": "Pallavi (Age 6)",
+      "ageGroup": "kid",
+      "age": 6,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G181"
+    },
+    {
+      "id": "G184",
+      "name": "Aarti (Age 6)",
+      "ageGroup": "kid",
+      "age": 6,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G181"
+    },
+    {
+      "id": "G185",
+      "name": "Neha Mehta",
+      "ageGroup": "adult",
+      "age": 37,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G186",
+      "mustSitWith": null
+    },
+    {
+      "id": "G186",
+      "name": "Arjun Deshmukh",
+      "ageGroup": "adult",
+      "age": 44,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G185",
+      "mustSitWith": null
+    },
+    {
+      "id": "G187",
+      "name": "Ajay (Age 9)",
+      "ageGroup": "kid",
+      "age": 9,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G185"
+    },
+    {
+      "id": "G188",
+      "name": "Anita (Age 7)",
+      "ageGroup": "kid",
+      "age": 7,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G185"
+    },
+    {
+      "id": "G189",
+      "name": "Meera Gupta",
+      "ageGroup": "adult",
+      "age": 39,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": "G190",
+      "mustSitWith": null
+    },
+    {
+      "id": "G190",
+      "name": "Sanjay Mehta",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": "G189",
+      "mustSitWith": null
+    },
+    {
+      "id": "G191",
+      "name": "Sanjay (Age 9)",
+      "ageGroup": "kid",
+      "age": 9,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G189"
+    },
+    {
+      "id": "G192",
+      "name": "Arjun (Age 6)",
+      "ageGroup": "kid",
+      "age": 6,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G189"
+    },
+    {
+      "id": "G193",
+      "name": "Ritu Verma",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G194",
+      "mustSitWith": null
+    },
+    {
+      "id": "G194",
+      "name": "Anil Verma",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G193",
+      "mustSitWith": null
+    },
+    {
+      "id": "G195",
+      "name": "Seema (Age 7)",
+      "ageGroup": "kid",
+      "age": 7,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G193"
+    },
+    {
+      "id": "G196",
+      "name": "Arjun (Age 8)",
+      "ageGroup": "kid",
+      "age": 8,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G193"
+    },
+    {
+      "id": "G197",
+      "name": "Komal Verma",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G198",
+      "mustSitWith": null
+    },
+    {
+      "id": "G198",
+      "name": "Ramesh Verma",
+      "ageGroup": "adult",
+      "age": 37,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G197",
+      "mustSitWith": null
+    },
+    {
+      "id": "G199",
+      "name": "Shweta (Age 7)",
+      "ageGroup": "kid",
+      "age": 7,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G197"
+    },
+    {
+      "id": "G200",
+      "name": "Anita (Age 9)",
+      "ageGroup": "kid",
+      "age": 9,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G197"
+    },
+    {
+      "id": "G201",
+      "name": "Divya Tiwari",
+      "ageGroup": "adult",
+      "age": 38,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G202",
+      "mustSitWith": null
+    },
+    {
+      "id": "G202",
+      "name": "Vikram Verma",
+      "ageGroup": "adult",
+      "age": 42,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G201",
+      "mustSitWith": null
+    },
+    {
+      "id": "G203",
+      "name": "Sanjay (Age 4)",
+      "ageGroup": "kid",
+      "age": 4,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G201"
+    },
+    {
+      "id": "G204",
+      "name": "Mahesh (Age 10)",
+      "ageGroup": "kid",
+      "age": 10,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G201"
+    },
+    {
+      "id": "G205",
+      "name": "Ritu Patel",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G206",
+      "mustSitWith": null
+    },
+    {
+      "id": "G206",
+      "name": "Rohan Patel",
+      "ageGroup": "adult",
+      "age": 42,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G205",
+      "mustSitWith": null
+    },
+    {
+      "id": "G207",
+      "name": "Divya (Age 5)",
+      "ageGroup": "kid",
+      "age": 5,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G205"
+    },
+    {
+      "id": "G208",
+      "name": "Anita (Age 5)",
+      "ageGroup": "kid",
+      "age": 5,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G205"
+    },
+    {
+      "id": "G209",
+      "name": "Priya Mehta",
+      "ageGroup": "adult",
+      "age": 33,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G210",
+      "mustSitWith": null
+    },
+    {
+      "id": "G210",
+      "name": "Vijay Mehta",
+      "ageGroup": "adult",
+      "age": 45,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G209",
+      "mustSitWith": null
+    },
+    {
+      "id": "G211",
+      "name": "Siddharth (Age 10)",
+      "ageGroup": "kid",
+      "age": 10,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G209"
+    },
+    {
+      "id": "G212",
+      "name": "Vijay (Age 7)",
+      "ageGroup": "kid",
+      "age": 7,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G209"
+    },
+    {
+      "id": "G213",
+      "name": "Radha Sharma",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G214",
+      "mustSitWith": null
+    },
+    {
+      "id": "G214",
+      "name": "Amit Sharma",
+      "ageGroup": "adult",
+      "age": 43,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G213",
+      "mustSitWith": null
+    },
+    {
+      "id": "G215",
+      "name": "Sumit (Age 6)",
+      "ageGroup": "kid",
+      "age": 6,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G213"
+    },
+    {
+      "id": "G216",
+      "name": "Geeta (Age 8)",
+      "ageGroup": "kid",
+      "age": 8,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": "G213"
+    },
+    {
+      "id": "G217",
+      "name": "Mahesh Sharma",
+      "ageGroup": "adult",
+      "age": 39,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G218",
+      "mustSitWith": null
+    },
+    {
+      "id": "G218",
+      "name": "Komal Sharma",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G217",
+      "mustSitWith": null
+    },
+    {
+      "id": "G219",
+      "name": "Rajesh Verma",
+      "ageGroup": "adult",
+      "age": 58,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G220",
+      "mustSitWith": null
+    },
+    {
+      "id": "G220",
+      "name": "Varsha Verma",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G219",
+      "mustSitWith": null
+    },
+    {
+      "id": "G221",
+      "name": "Ramesh Sharma",
+      "ageGroup": "adult",
+      "age": 51,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G222",
+      "mustSitWith": null
+    },
+    {
+      "id": "G222",
+      "name": "Sunita Sharma",
+      "ageGroup": "adult",
+      "age": 38,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G221",
+      "mustSitWith": null
+    },
+    {
+      "id": "G223",
+      "name": "Sanjay Mehta",
+      "ageGroup": "adult",
+      "age": 46,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G224",
+      "mustSitWith": null
+    },
+    {
+      "id": "G224",
+      "name": "Seema Mehta",
+      "ageGroup": "adult",
+      "age": 54,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G223",
+      "mustSitWith": null
+    },
+    {
+      "id": "G225",
+      "name": "Pranav Kulkarni",
+      "ageGroup": "adult",
+      "age": 27,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G226",
+      "mustSitWith": null
+    },
+    {
+      "id": "G226",
+      "name": "Kiran Verma",
+      "ageGroup": "adult",
+      "age": 25,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G225",
+      "mustSitWith": null
+    },
+    {
+      "id": "G227",
+      "name": "Amit Mehta",
+      "ageGroup": "adult",
+      "age": 54,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G228",
+      "mustSitWith": null
+    },
+    {
+      "id": "G228",
+      "name": "Sneha Mehta",
+      "ageGroup": "adult",
+      "age": 49,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G227",
+      "mustSitWith": null
+    },
+    {
+      "id": "G229",
+      "name": "Vikram Verma",
+      "ageGroup": "adult",
+      "age": 51,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G230",
+      "mustSitWith": null
+    },
+    {
+      "id": "G230",
+      "name": "Anita Tiwari",
+      "ageGroup": "adult",
+      "age": 43,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G229",
+      "mustSitWith": null
+    },
+    {
+      "id": "G231",
+      "name": "Gaurav Mehta",
+      "ageGroup": "adult",
+      "age": 57,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G232",
+      "mustSitWith": null
+    },
+    {
+      "id": "G232",
+      "name": "Radha Mehta",
+      "ageGroup": "adult",
+      "age": 55,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G231",
+      "mustSitWith": null
+    },
+    {
+      "id": "G233",
+      "name": "Sanjay Verma",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G234",
+      "mustSitWith": null
+    },
+    {
+      "id": "G234",
+      "name": "Anita Joshi",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G233",
+      "mustSitWith": null
+    },
+    {
+      "id": "G235",
+      "name": "Harsh Verma",
+      "ageGroup": "adult",
+      "age": 38,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G236",
+      "mustSitWith": null
+    },
+    {
+      "id": "G236",
+      "name": "Priya Deshmukh",
+      "ageGroup": "adult",
+      "age": 37,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G235",
+      "mustSitWith": null
+    },
+    {
+      "id": "G237",
+      "name": "Harsh Joshi",
+      "ageGroup": "adult",
+      "age": 57,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G238",
+      "mustSitWith": null
+    },
+    {
+      "id": "G238",
+      "name": "Sneha Kulkarni",
+      "ageGroup": "adult",
+      "age": 55,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": "G237",
+      "mustSitWith": null
+    },
+    {
+      "id": "G239",
+      "name": "Siddharth Joshi",
+      "ageGroup": "adult",
+      "age": 45,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G240",
+      "mustSitWith": null
+    },
+    {
+      "id": "G240",
+      "name": "Seema Mehta",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G239",
+      "mustSitWith": null
+    },
+    {
+      "id": "G241",
+      "name": "Gaurav Joshi",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G242",
+      "mustSitWith": null
+    },
+    {
+      "id": "G242",
+      "name": "Bhavna Joshi",
+      "ageGroup": "adult",
+      "age": 27,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G241",
+      "mustSitWith": null
+    },
+    {
+      "id": "G243",
+      "name": "Anil Joshi",
+      "ageGroup": "adult",
+      "age": 33,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G244",
+      "mustSitWith": null
+    },
+    {
+      "id": "G244",
+      "name": "Ritu Deshmukh",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G243",
+      "mustSitWith": null
+    },
+    {
+      "id": "G245",
+      "name": "Aarav Mehta",
+      "ageGroup": "adult",
+      "age": 28,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G246",
+      "mustSitWith": null
+    },
+    {
+      "id": "G246",
+      "name": "Neha Mehta",
+      "ageGroup": "adult",
+      "age": 50,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G245",
+      "mustSitWith": null
+    },
+    {
+      "id": "G247",
+      "name": "Pranav Sharma",
+      "ageGroup": "adult",
+      "age": 44,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": "G248",
+      "mustSitWith": null
+    },
+    {
+      "id": "G248",
+      "name": "Ananya Gupta",
+      "ageGroup": "adult",
+      "age": 29,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": "G247",
+      "mustSitWith": null
+    },
+    {
+      "id": "G249",
+      "name": "Sanjay Joshi",
+      "ageGroup": "adult",
+      "age": 45,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G250",
+      "mustSitWith": null
+    },
+    {
+      "id": "G250",
+      "name": "Meera Sharma",
+      "ageGroup": "adult",
+      "age": 54,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G249",
+      "mustSitWith": null
+    },
+    {
+      "id": "G251",
+      "name": "Suresh Sharma",
+      "ageGroup": "adult",
+      "age": 41,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G252",
+      "mustSitWith": null
+    },
+    {
+      "id": "G252",
+      "name": "Geeta Joshi",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G251",
+      "mustSitWith": null
+    },
+    {
+      "id": "G253",
+      "name": "Karan Sharma",
+      "ageGroup": "adult",
+      "age": 37,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G254",
+      "mustSitWith": null
+    },
+    {
+      "id": "G254",
+      "name": "Neha Sharma",
+      "ageGroup": "adult",
+      "age": 55,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G253",
+      "mustSitWith": null
+    },
+    {
+      "id": "G255",
+      "name": "Amit Kulkarni",
+      "ageGroup": "adult",
+      "age": 52,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": "G256",
+      "mustSitWith": null
+    },
+    {
+      "id": "G256",
+      "name": "Bhavna Kulkarni",
+      "ageGroup": "adult",
+      "age": 47,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": "G255",
+      "mustSitWith": null
+    },
+    {
+      "id": "G257",
+      "name": "Sunil Kulkarni",
+      "ageGroup": "adult",
+      "age": 53,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": "G258",
+      "mustSitWith": null
+    },
+    {
+      "id": "G258",
+      "name": "Nisha Kulkarni",
+      "ageGroup": "adult",
+      "age": 29,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": "G257",
+      "mustSitWith": null
+    },
+    {
+      "id": "G259",
+      "name": "Deepak Kulkarni",
+      "ageGroup": "adult",
+      "age": 30,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": "G260",
+      "mustSitWith": null
+    },
+    {
+      "id": "G260",
+      "name": "Seema Nair",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": "G259",
+      "mustSitWith": null
+    },
+    {
+      "id": "G261",
+      "name": "Aarav Sharma",
+      "ageGroup": "adult",
+      "age": 52,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G262",
+      "mustSitWith": null
+    },
+    {
+      "id": "G262",
+      "name": "Sneha Mehta",
+      "ageGroup": "adult",
+      "age": 25,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G261",
+      "mustSitWith": null
+    },
+    {
+      "id": "G263",
+      "name": "Rohan Deshmukh",
+      "ageGroup": "adult",
+      "age": 42,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G264",
+      "mustSitWith": null
+    },
+    {
+      "id": "G264",
+      "name": "Pooja Mehta",
+      "ageGroup": "adult",
+      "age": 24,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G263",
+      "mustSitWith": null
+    },
+    {
+      "id": "G265",
+      "name": "Harsh Mehta",
+      "ageGroup": "adult",
+      "age": 42,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G266",
+      "mustSitWith": null
+    },
+    {
+      "id": "G266",
+      "name": "Seema Mehta",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G265",
+      "mustSitWith": null
+    },
+    {
+      "id": "G267",
+      "name": "Rohan Sharma",
+      "ageGroup": "adult",
+      "age": 47,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G268",
+      "mustSitWith": null
+    },
+    {
+      "id": "G268",
+      "name": "Komal Sharma",
+      "ageGroup": "adult",
+      "age": 27,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": "G267",
+      "mustSitWith": null
+    },
+    {
+      "id": "G269",
+      "name": "Nitin Verma",
+      "ageGroup": "adult",
+      "age": 54,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G270",
+      "mustSitWith": null
+    },
+    {
+      "id": "G270",
+      "name": "Komal Deshmukh",
+      "ageGroup": "adult",
+      "age": 30,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G269",
+      "mustSitWith": null
+    },
+    {
+      "id": "G271",
+      "name": "Sunil Verma",
+      "ageGroup": "adult",
+      "age": 27,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G272",
+      "mustSitWith": null
+    },
+    {
+      "id": "G272",
+      "name": "Anita Verma",
+      "ageGroup": "adult",
+      "age": 52,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G271",
+      "mustSitWith": null
+    },
+    {
+      "id": "G273",
+      "name": "Mahesh Gupta",
+      "ageGroup": "adult",
+      "age": 54,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": "G274",
+      "mustSitWith": null
+    },
+    {
+      "id": "G274",
+      "name": "Shweta Gupta",
+      "ageGroup": "adult",
+      "age": 25,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": "G273",
+      "mustSitWith": null
+    },
+    {
+      "id": "G275",
+      "name": "Nitin Joshi",
+      "ageGroup": "adult",
+      "age": 31,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G276",
+      "mustSitWith": null
+    },
+    {
+      "id": "G276",
+      "name": "Rekha Joshi",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G275",
+      "mustSitWith": null
+    },
+    {
+      "id": "G277",
+      "name": "Suresh Verma",
+      "ageGroup": "adult",
+      "age": 58,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G278",
+      "mustSitWith": null
+    },
+    {
+      "id": "G278",
+      "name": "Kavita Deshmukh",
+      "ageGroup": "adult",
+      "age": 33,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G277",
+      "mustSitWith": null
+    },
+    {
+      "id": "G279",
+      "name": "Pranav Verma",
+      "ageGroup": "adult",
+      "age": 54,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G280",
+      "mustSitWith": null
+    },
+    {
+      "id": "G280",
+      "name": "Pallavi Verma",
+      "ageGroup": "adult",
+      "age": 39,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G279",
+      "mustSitWith": null
+    },
+    {
+      "id": "G281",
+      "name": "Nitin Deshmukh",
+      "ageGroup": "adult",
+      "age": 56,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G282",
+      "mustSitWith": null
+    },
+    {
+      "id": "G282",
+      "name": "Ananya Deshmukh",
+      "ageGroup": "adult",
+      "age": 52,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G281",
+      "mustSitWith": null
+    },
+    {
+      "id": "G283",
+      "name": "Mahesh Kulkarni",
+      "ageGroup": "adult",
+      "age": 49,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": "G284",
+      "mustSitWith": null
+    },
+    {
+      "id": "G284",
+      "name": "Divya Kulkarni",
+      "ageGroup": "adult",
+      "age": 55,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": "G283",
+      "mustSitWith": null
+    },
+    {
+      "id": "G285",
+      "name": "Sumit Tiwari",
+      "ageGroup": "adult",
+      "age": 54,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": "G286",
+      "mustSitWith": null
+    },
+    {
+      "id": "G286",
+      "name": "Meera Kulkarni",
+      "ageGroup": "adult",
+      "age": 44,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": "G285",
+      "mustSitWith": null
+    },
+    {
+      "id": "G287",
+      "name": "Karan Nair",
+      "ageGroup": "adult",
+      "age": 26,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G288",
+      "mustSitWith": null
+    },
+    {
+      "id": "G288",
+      "name": "Seema Verma",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": "G287",
+      "mustSitWith": null
+    },
+    {
+      "id": "G289",
+      "name": "Mahesh Deshmukh",
+      "ageGroup": "adult",
+      "age": 38,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G290",
+      "mustSitWith": null
+    },
+    {
+      "id": "G290",
+      "name": "Aarti Deshmukh",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G289",
+      "mustSitWith": null
+    },
+    {
+      "id": "G291",
+      "name": "Sumit Verma",
+      "ageGroup": "adult",
+      "age": 51,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G292",
+      "mustSitWith": null
+    },
+    {
+      "id": "G292",
+      "name": "Rekha Patel",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": "G291",
+      "mustSitWith": null
+    },
+    {
+      "id": "G293",
+      "name": "Anil Joshi",
+      "ageGroup": "adult",
+      "age": 58,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G294",
+      "mustSitWith": null
+    },
+    {
+      "id": "G294",
+      "name": "Ritu Verma",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G293",
+      "mustSitWith": null
+    },
+    {
+      "id": "G295",
+      "name": "Suresh Joshi",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G296",
+      "mustSitWith": null
+    },
+    {
+      "id": "G296",
+      "name": "Komal Joshi",
+      "ageGroup": "adult",
+      "age": 26,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": "G295",
+      "mustSitWith": null
+    },
+    {
+      "id": "G297",
+      "name": "Ajay Verma",
+      "ageGroup": "adult",
+      "age": 57,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G298",
+      "mustSitWith": null
+    },
+    {
+      "id": "G298",
+      "name": "Kiran Patel",
+      "ageGroup": "adult",
+      "age": 54,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": "G297",
+      "mustSitWith": null
+    },
+    {
+      "id": "G299",
+      "name": "Sunil Sharma",
+      "ageGroup": "adult",
+      "age": 29,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G300",
+      "mustSitWith": null
+    },
+    {
+      "id": "G300",
+      "name": "Ritu Sharma",
+      "ageGroup": "adult",
+      "age": 42,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": "G299",
+      "mustSitWith": null
+    },
+    {
+      "id": "G301",
+      "name": "Vijay Gupta",
+      "ageGroup": "adult",
+      "age": 41,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": "G302",
+      "mustSitWith": null
+    },
+    {
+      "id": "G302",
+      "name": "Anita Tiwari",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": "G301",
+      "mustSitWith": null
+    },
+    {
+      "id": "G303",
+      "name": "Vijay Deshmukh",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G304",
+      "mustSitWith": null
+    },
+    {
+      "id": "G304",
+      "name": "Divya Tiwari",
+      "ageGroup": "adult",
+      "age": 46,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": "G303",
+      "mustSitWith": null
+    },
+    {
+      "id": "G305",
+      "name": "Komal Kulkarni",
+      "ageGroup": "adult",
+      "age": 21,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G306",
+      "name": "Rekha Sharma",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G307",
+      "name": "Aarav Gupta",
+      "ageGroup": "adult",
+      "age": 37,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G308",
+      "name": "Rekha Kulkarni",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G309",
+      "name": "Anita Joshi",
+      "ageGroup": "adult",
+      "age": 22,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G310",
+      "name": "Pranav Joshi",
+      "ageGroup": "adult",
+      "age": 41,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G311",
+      "name": "Pranav Verma",
+      "ageGroup": "adult",
+      "age": 24,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G312",
+      "name": "Anita Gupta",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G313",
+      "name": "Radha Verma",
+      "ageGroup": "adult",
+      "age": 43,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G314",
+      "name": "Vijay Gupta",
+      "ageGroup": "adult",
+      "age": 23,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G315",
+      "name": "Sunil Patel",
+      "ageGroup": "adult",
+      "age": 38,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G316",
+      "name": "Sunil Sharma",
+      "ageGroup": "adult",
+      "age": 20,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G317",
+      "name": "Ajay Verma",
+      "ageGroup": "adult",
+      "age": 23,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G318",
+      "name": "Neha Kulkarni",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G319",
+      "name": "Rajesh Mehta",
+      "ageGroup": "adult",
+      "age": 39,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G320",
+      "name": "Meera Deshmukh",
+      "ageGroup": "adult",
+      "age": 28,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G321",
+      "name": "Shweta Sharma",
+      "ageGroup": "adult",
+      "age": 24,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G322",
+      "name": "Dev Patel",
+      "ageGroup": "adult",
+      "age": 23,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G323",
+      "name": "Komal Mehta",
+      "ageGroup": "adult",
+      "age": 28,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G324",
+      "name": "Bhavna Kulkarni",
+      "ageGroup": "adult",
+      "age": 28,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G325",
+      "name": "Divya Mehta",
+      "ageGroup": "adult",
+      "age": 30,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G326",
+      "name": "Gaurav Joshi",
+      "ageGroup": "adult",
+      "age": 26,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G327",
+      "name": "Pallavi Mehta",
+      "ageGroup": "adult",
+      "age": 27,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G328",
+      "name": "Mahesh Verma",
+      "ageGroup": "adult",
+      "age": 24,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G329",
+      "name": "Kiran Gupta",
+      "ageGroup": "adult",
+      "age": 26,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G330",
+      "name": "Nisha Gupta",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G331",
+      "name": "Komal Verma",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G332",
+      "name": "Deepak Verma",
+      "ageGroup": "adult",
+      "age": 26,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G333",
+      "name": "Karan Verma",
+      "ageGroup": "adult",
+      "age": 24,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G334",
+      "name": "Kiran Mehta",
+      "ageGroup": "adult",
+      "age": 21,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G335",
+      "name": "Bhavna Gupta",
+      "ageGroup": "adult",
+      "age": 39,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G336",
+      "name": "Nisha Deshmukh",
+      "ageGroup": "adult",
+      "age": 33,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G337",
+      "name": "Varsha Nair",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G338",
+      "name": "Rekha Verma",
+      "ageGroup": "adult",
+      "age": 20,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G339",
+      "name": "Rekha Patel",
+      "ageGroup": "adult",
+      "age": 31,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G340",
+      "name": "Seema Sharma",
+      "ageGroup": "adult",
+      "age": 23,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G341",
+      "name": "Aarav Kulkarni",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G342",
+      "name": "Karan Mehta",
+      "ageGroup": "adult",
+      "age": 31,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G343",
+      "name": "Mahesh Sharma",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G344",
+      "name": "Shweta Sharma",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G345",
+      "name": "Ananya Sharma",
+      "ageGroup": "adult",
+      "age": 48,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G346",
+      "name": "Rajesh Joshi",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G347",
+      "name": "Vijay Patel",
+      "ageGroup": "adult",
+      "age": 46,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G348",
+      "name": "Geeta Kulkarni",
+      "ageGroup": "adult",
+      "age": 23,
+      "side": "groom",
+      "familyGroup": "Kulkarni_Friends",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G349",
+      "name": "Ananya Sharma",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G350",
+      "name": "Meera Sharma",
+      "ageGroup": "adult",
+      "age": 41,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G351",
+      "name": "Anita Mehta",
+      "ageGroup": "adult",
+      "age": 21,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G352",
+      "name": "Seema Sharma",
+      "ageGroup": "adult",
+      "age": 33,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G353",
+      "name": "Kiran Joshi",
+      "ageGroup": "adult",
+      "age": 42,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G354",
+      "name": "Karan Deshmukh",
+      "ageGroup": "adult",
+      "age": 25,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G355",
+      "name": "Gaurav Sharma",
+      "ageGroup": "adult",
+      "age": 29,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G356",
+      "name": "Kavita Verma",
+      "ageGroup": "adult",
+      "age": 31,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G357",
+      "name": "Kiran Sharma",
+      "ageGroup": "adult",
+      "age": 44,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G358",
+      "name": "Geeta Gupta",
+      "ageGroup": "adult",
+      "age": 39,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G359",
+      "name": "Ananya Nair",
+      "ageGroup": "adult",
+      "age": 36,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G360",
+      "name": "Ritu Joshi",
+      "ageGroup": "adult",
+      "age": 39,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G361",
+      "name": "Pooja Verma",
+      "ageGroup": "adult",
+      "age": 47,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G362",
+      "name": "Ajay Nair",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G363",
+      "name": "Radha Joshi",
+      "ageGroup": "adult",
+      "age": 28,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G364",
+      "name": "Gaurav Verma",
+      "ageGroup": "adult",
+      "age": 26,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G365",
+      "name": "Pallavi Gupta",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G366",
+      "name": "Rekha Sharma",
+      "ageGroup": "adult",
+      "age": 39,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G367",
+      "name": "Varsha Mehta",
+      "ageGroup": "adult",
+      "age": 31,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G368",
+      "name": "Aarti Patel",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G369",
+      "name": "Amit Verma",
+      "ageGroup": "adult",
+      "age": 31,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G370",
+      "name": "Priya Verma",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G371",
+      "name": "Ajay Sharma",
+      "ageGroup": "adult",
+      "age": 37,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G372",
+      "name": "Nitin Sharma",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G373",
+      "name": "Priya Verma",
+      "ageGroup": "adult",
+      "age": 21,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G374",
+      "name": "Aarav Sharma",
+      "ageGroup": "adult",
+      "age": 31,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G375",
+      "name": "Kavita Gupta",
+      "ageGroup": "adult",
+      "age": 37,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G376",
+      "name": "Sunil Deshmukh",
+      "ageGroup": "adult",
+      "age": 47,
+      "side": "both",
+      "familyGroup": "Deshmukh_Neighbors",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G377",
+      "name": "Mahesh Patel",
+      "ageGroup": "adult",
+      "age": 22,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G378",
+      "name": "Mohit Mehta",
+      "ageGroup": "adult",
+      "age": 21,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G379",
+      "name": "Nisha Kulkarni",
+      "ageGroup": "adult",
+      "age": 33,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G380",
+      "name": "Sneha Mehta",
+      "ageGroup": "adult",
+      "age": 29,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G381",
+      "name": "Kiran Tiwari",
+      "ageGroup": "adult",
+      "age": 25,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G382",
+      "name": "Pallavi Gupta",
+      "ageGroup": "adult",
+      "age": 34,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G383",
+      "name": "Divya Gupta",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G384",
+      "name": "Sunil Verma",
+      "ageGroup": "adult",
+      "age": 45,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G385",
+      "name": "Sneha Joshi",
+      "ageGroup": "adult",
+      "age": 43,
+      "side": "groom",
+      "familyGroup": "Joshi_Pune",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G386",
+      "name": "Vikram Mehta",
+      "ageGroup": "adult",
+      "age": 44,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G387",
+      "name": "Mahesh Verma",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G388",
+      "name": "Rekha Sharma",
+      "ageGroup": "adult",
+      "age": 31,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G389",
+      "name": "Anil Gupta",
+      "ageGroup": "adult",
+      "age": 26,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G390",
+      "name": "Anita Verma",
+      "ageGroup": "adult",
+      "age": 37,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G391",
+      "name": "Ajay Sharma",
+      "ageGroup": "adult",
+      "age": 37,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G392",
+      "name": "Aarav Verma",
+      "ageGroup": "adult",
+      "age": 37,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G393",
+      "name": "Sumit Verma",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "bride",
+      "familyGroup": "Verma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G394",
+      "name": "Sneha Mehta",
+      "ageGroup": "adult",
+      "age": 25,
+      "side": "bride",
+      "familyGroup": "Mehta_College",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G395",
+      "name": "Anita Nair",
+      "ageGroup": "adult",
+      "age": 24,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G396",
+      "name": "Nisha Gupta",
+      "ageGroup": "adult",
+      "age": 37,
+      "side": "both",
+      "familyGroup": "Gupta_Office",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G397",
+      "name": "Deepak Verma",
+      "ageGroup": "adult",
+      "age": 40,
+      "side": "bride",
+      "familyGroup": "Verma_Delhi",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G398",
+      "name": "Meera Sharma",
+      "ageGroup": "adult",
+      "age": 32,
+      "side": "groom",
+      "familyGroup": "Sharma_Core",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G399",
+      "name": "Sunil Sharma",
+      "ageGroup": "adult",
+      "age": 41,
+      "side": "groom",
+      "familyGroup": "Sharma_Nagpur",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    },
+    {
+      "id": "G400",
+      "name": "Pranav Patel",
+      "ageGroup": "adult",
+      "age": 29,
+      "side": "bride",
+      "familyGroup": "Patel_Cousins",
+      "needs": [],
+      "coupleWith": null,
+      "mustSitWith": null
+    }
+  ],
+  "relationships": [
+    {
+      "a": "G001",
+      "b": "G002",
+      "type": "EXTREME_GRUDGE",
+      "note": "2009 property dispute \u2014 no eye contact"
+    },
+    {
+      "a": "G005",
+      "b": "G006",
+      "type": "SOFT_GRUDGE",
+      "note": "Mild neighborhood awkwardness"
+    },
+    {
+      "a": "G075",
+      "b": "G243",
+      "type": "EXTREME_GRUDGE",
+      "note": "Family feud #1"
+    },
+    {
+      "a": "G211",
+      "b": "G149",
+      "type": "EXTREME_GRUDGE",
+      "note": "Family feud #2"
+    },
+    {
+      "a": "G033",
+      "b": "G251",
+      "type": "EXTREME_GRUDGE",
+      "note": "Family feud #3"
+    },
+    {
+      "a": "G196",
+      "b": "G120",
+      "type": "EXTREME_GRUDGE",
+      "note": "Family feud #4"
+    },
+    {
+      "a": "G199",
+      "b": "G264",
+      "type": "EXTREME_GRUDGE",
+      "note": "Family feud #5"
+    },
+    {
+      "a": "G377",
+      "b": "G189",
+      "type": "EXTREME_GRUDGE",
+      "note": "Family feud #6"
+    },
+    {
+      "a": "G398",
+      "b": "G237",
+      "type": "HARD_GRUDGE",
+      "note": "No same table #1"
+    },
+    {
+      "a": "G037",
+      "b": "G246",
+      "type": "HARD_GRUDGE",
+      "note": "No same table #2"
+    },
+    {
+      "a": "G315",
+      "b": "G172",
+      "type": "HARD_GRUDGE",
+      "note": "No same table #3"
+    },
+    {
+      "a": "G301",
+      "b": "G283",
+      "type": "HARD_GRUDGE",
+      "note": "No same table #4"
+    },
+    {
+      "a": "G033",
+      "b": "G268",
+      "type": "HARD_GRUDGE",
+      "note": "No same table #5"
+    },
+    {
+      "a": "G376",
+      "b": "G004",
+      "type": "HARD_GRUDGE",
+      "note": "No same table #6"
+    },
+    {
+      "a": "G282",
+      "b": "G166",
+      "type": "HARD_GRUDGE",
+      "note": "No same table #7"
+    },
+    {
+      "a": "G090",
+      "b": "G058",
+      "type": "HARD_GRUDGE",
+      "note": "No same table #8"
+    },
+    {
+      "a": "G268",
+      "b": "G170",
+      "type": "HARD_GRUDGE",
+      "note": "No same table #9"
+    },
+    {
+      "a": "G169",
+      "b": "G183",
+      "type": "HARD_GRUDGE",
+      "note": "No same table #10"
+    },
+    {
+      "a": "G004",
+      "b": "G366",
+      "type": "SOFT_GRUDGE",
+      "note": "Mild awkwardness #1"
+    },
+    {
+      "a": "G145",
+      "b": "G139",
+      "type": "SOFT_GRUDGE",
+      "note": "Mild awkwardness #2"
+    },
+    {
+      "a": "G384",
+      "b": "G397",
+      "type": "SOFT_GRUDGE",
+      "note": "Mild awkwardness #3"
+    },
+    {
+      "a": "G084",
+      "b": "G168",
+      "type": "SOFT_GRUDGE",
+      "note": "Mild awkwardness #4"
+    },
+    {
+      "a": "G362",
+      "b": "G292",
+      "type": "SOFT_GRUDGE",
+      "note": "Mild awkwardness #5"
+    },
+    {
+      "a": "G159",
+      "b": "G035",
+      "type": "SOFT_GRUDGE",
+      "note": "Mild awkwardness #6"
+    },
+    {
+      "a": "G250",
+      "b": "G255",
+      "type": "SOFT_GRUDGE",
+      "note": "Mild awkwardness #7"
+    },
+    {
+      "a": "G341",
+      "b": "G389",
+      "type": "SOFT_GRUDGE",
+      "note": "Mild awkwardness #8"
+    },
+    {
+      "a": "G178",
+      "b": "G287",
+      "type": "SOFT_GRUDGE",
+      "note": "Mild awkwardness #9"
+    },
+    {
+      "a": "G390",
+      "b": "G015",
+      "type": "SOFT_GRUDGE",
+      "note": "Mild awkwardness #10"
+    },
+    {
+      "a": "G135",
+      "b": "G038",
+      "type": "SOFT_GRUDGE",
+      "note": "Mild awkwardness #11"
+    },
+    {
+      "a": "G148",
+      "b": "G097",
+      "type": "SOFT_GRUDGE",
+      "note": "Mild awkwardness #12"
+    },
+    {
+      "a": "G344",
+      "b": "G384",
+      "type": "BEST_FRIENDS",
+      "weight": 2,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G364",
+      "b": "G363",
+      "type": "BEST_FRIENDS",
+      "weight": 1,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G340",
+      "b": "G397",
+      "type": "BEST_FRIENDS",
+      "weight": 2,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G393",
+      "b": "G316",
+      "type": "BEST_FRIENDS",
+      "weight": 3,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G310",
+      "b": "G340",
+      "type": "BEST_FRIENDS",
+      "weight": 2,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G348",
+      "b": "G394",
+      "type": "BEST_FRIENDS",
+      "weight": 1,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G354",
+      "b": "G372",
+      "type": "BEST_FRIENDS",
+      "weight": 3,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G360",
+      "b": "G400",
+      "type": "BEST_FRIENDS",
+      "weight": 2,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G358",
+      "b": "G316",
+      "type": "BEST_FRIENDS",
+      "weight": 1,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G394",
+      "b": "G392",
+      "type": "BEST_FRIENDS",
+      "weight": 2,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G320",
+      "b": "G395",
+      "type": "BEST_FRIENDS",
+      "weight": 1,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G371",
+      "b": "G321",
+      "type": "BEST_FRIENDS",
+      "weight": 1,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G346",
+      "b": "G378",
+      "type": "BEST_FRIENDS",
+      "weight": 2,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G333",
+      "b": "G338",
+      "type": "BEST_FRIENDS",
+      "weight": 3,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G391",
+      "b": "G339",
+      "type": "BEST_FRIENDS",
+      "weight": 1,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G391",
+      "b": "G341",
+      "type": "BEST_FRIENDS",
+      "weight": 1,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G377",
+      "b": "G340",
+      "type": "BEST_FRIENDS",
+      "weight": 2,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G340",
+      "b": "G363",
+      "type": "BEST_FRIENDS",
+      "weight": 3,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G396",
+      "b": "G399",
+      "type": "BEST_FRIENDS",
+      "weight": 1,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G375",
+      "b": "G321",
+      "type": "BEST_FRIENDS",
+      "weight": 2,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G339",
+      "b": "G355",
+      "type": "BEST_FRIENDS",
+      "weight": 1,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G327",
+      "b": "G355",
+      "type": "BEST_FRIENDS",
+      "weight": 1,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G384",
+      "b": "G352",
+      "type": "BEST_FRIENDS",
+      "weight": 2,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G376",
+      "b": "G393",
+      "type": "BEST_FRIENDS",
+      "weight": 1,
+      "note": "College/cousin gang"
+    },
+    {
+      "a": "G399",
+      "b": "G376",
+      "type": "BEST_FRIENDS",
+      "weight": 1,
+      "note": "College/cousin gang"
+    }
+  ],
+  "pinnedTables": {}
+}

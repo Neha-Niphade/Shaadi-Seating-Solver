@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Frontend & TypeScript build outputs
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# AWS Amplify Gen 2 & CDK generated files
+.amplify/
+amplify_outputs*
+amplifyconfiguration*
+cdk.out/
+.cdk.staging/
+
+# Rust Lambda build artifacts (compiled bootstrap binary & zip)
+lambdas/rust-sa-solver/target/
+
+# Python virtual environment & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables & AWS credentials/keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*accessKeys*.csv
+credentials.csv
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
