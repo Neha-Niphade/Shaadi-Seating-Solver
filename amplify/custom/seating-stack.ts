@@ -29,7 +29,7 @@ export class SeatingSolverStack extends Construct {
     super(scope, id);
     const region = cdk.Stack.of(this).region;
 
-    // 1. DynamoDB Table + ByOwner index
+    // 1. DynamoDB Single-Table + ByOwner GSI for fast user wedding listing
     const dataTable = new dynamodb.Table(this, "ShaadiDataTable", {
       partitionKey: { name: "PK", type: dynamodb.AttributeType.STRING },
       sortKey: { name: "SK", type: dynamodb.AttributeType.STRING },
@@ -43,7 +43,7 @@ export class SeatingSolverStack extends Construct {
       projectionType: dynamodb.ProjectionType.ALL,
     });
 
-    // 2. S3 bucket for temporary solver JSON files (auto-deletes after 7 days)
+    // 2. S3 Claim-Check Bucket (auto-expires temporary Step Functions blobs in 7 days)
     const artifactBucket = new s3.Bucket(this, "SolverArtifactBucket", {
       lifecycleRules: [{ prefix: "executions/", expiration: cdk.Duration.days(7) }],
       blockPublicAccess: s3.BlockPublicAccess.BLOCK_ALL,
@@ -51,7 +51,7 @@ export class SeatingSolverStack extends Construct {
       autoDeleteObjects: true,
     });
 
-    // 3. Lambda 1: Validate & Fevicol Group (Node.js)
+    // 3. Lambda 1: Validate & Fevicol Group (Node.js 24)
     const validateFn = new nodejs.NodejsFunction(this, "ValidateAndGroupFn", {
       runtime: lambda.Runtime.NODEJS_24_X,
       architecture: lambda.Architecture.ARM_64,
@@ -63,7 +63,8 @@ export class SeatingSolverStack extends Construct {
     });
     artifactBucket.grantPut(validateFn);
 
-    // 4. Workers 1-8: Rust Lambda (must build bootstrap.zip BEFORE deploying!)
+    // 4. Workers 1-8: Rust Simulated Annealing Lambda
+    // Keep whichever path (bootstrap/bootstrap.zip vs sa-solver/bootstrap.zip) matches your built zip
     const rustSolverFn = new lambda.Function(this, "RustSaSolverFn", {
       runtime: lambda.Runtime.PROVIDED_AL2023,
       architecture: lambda.Architecture.ARM_64,
@@ -77,7 +78,8 @@ export class SeatingSolverStack extends Construct {
     });
     artifactBucket.grantRead(rustSolverFn);
 
-    // 5. Worker 9: Python OR-Tools Docker Lambda (Docker Desktop must be running!)
+    // 5. Worker 9: Python 3.13 + Google OR-Tools CP-SAT Docker Container Lambda
+    // Keep whichever architecture (ARM_64 vs X86_64) already works in your local Docker setup
     const cpsatSolverFn = new lambda.DockerImageFunction(this, "CpSatSolverFn", {
       code: lambda.DockerImageCode.fromImageAsset(
         path.join(process.cwd(), "lambdas/python-cpsat-solver")
@@ -89,17 +91,20 @@ export class SeatingSolverStack extends Construct {
     });
     artifactBucket.grantRead(cpsatSolverFn);
 
-    // 6. EventBridge + SNS email alerts
+    // 6. EventBridge + SNS for async planner notifications
     const alertTopic = new sns.Topic(this, "PlanGeneratedTopic");
     if (props.plannerAlertEmail) {
       alertTopic.addSubscription(new subscriptions.EmailSubscription(props.plannerAlertEmail));
     }
     new events.Rule(this, "PlanGeneratedRule", {
-      eventPattern: { source: ["shaadi.solver"], detailType: ["SeatingPlanGenerated"] },
+      eventPattern: {
+        source: ["shaadi.solver"],
+        detailType: ["SeatingPlanGenerated"],
+      },
       targets: [new targets.SnsTopic(alertTopic)],
     });
 
-    // 7. Lambda 3: Rank & Explain
+    // 7. Lambda 3: Rank & Explain (deterministic — DynamoDB + EventBridge only)
     const rankFn = new nodejs.NodejsFunction(this, "RankAndExplainFn", {
       runtime: lambda.Runtime.NODEJS_24_X,
       architecture: lambda.Architecture.ARM_64,
@@ -107,33 +112,21 @@ export class SeatingSolverStack extends Construct {
       timeout: cdk.Duration.seconds(10),
       memorySize: 512,
       tracing: lambda.Tracing.ACTIVE,
-      environment: { DATA_TABLE_NAME: dataTable.tableName, EVENT_BUS_NAME: "default", BEDROCK_REGION: region },
+      environment: {
+        DATA_TABLE_NAME: dataTable.tableName,
+        EVENT_BUS_NAME: "default",
+      },
     });
     artifactBucket.grantRead(rankFn);
     dataTable.grantWriteData(rankFn);
-    rankFn.addToRolePolicy(new iam.PolicyStatement({
-      actions: ["events:PutEvents"],
-      resources: [`arn:aws:events:${region}:${cdk.Stack.of(this).account}:event-bus/default`],
-    }));
-    rankFn.addToRolePolicy(new iam.PolicyStatement({
-      actions: ["bedrock:InvokeModel"],
-      resources: [`arn:aws:bedrock:${region}::foundation-model/amazon.nova-micro-v1:0`],
-    }));
+    rankFn.addToRolePolicy(
+      new iam.PolicyStatement({
+        actions: ["events:PutEvents"],
+        resources: [`arn:aws:events:${region}:${cdk.Stack.of(this).account}:event-bus/default`],
+      })
+    );
 
-    // 8. Bonus Lambda: Bedrock Hinglish rule extractor
-    const aiParseFn = new nodejs.NodejsFunction(this, "AiParseNotesFn", {
-      runtime: lambda.Runtime.NODEJS_24_X,
-      architecture: lambda.Architecture.ARM_64,
-      entry: path.join(process.cwd(), "amplify/functions/ai-parse-notes/handler.ts"),
-      timeout: cdk.Duration.seconds(10),
-      environment: { BEDROCK_REGION: region },
-    });
-    aiParseFn.addToRolePolicy(new iam.PolicyStatement({
-      actions: ["bedrock:InvokeModel"],
-      resources: [`arn:aws:bedrock:${region}::foundation-model/amazon.nova-micro-v1:0`],
-    }));
-
-    // 9. Weddings CRUD Lambda
+    // 8. CRUD Lambda for Weddings, Guests, Rules & Layouts (DynamoDB)
     const weddingsCrudFn = new nodejs.NodejsFunction(this, "WeddingsCrudFn", {
       runtime: lambda.Runtime.NODEJS_24_X,
       architecture: lambda.Architecture.ARM_64,
@@ -145,11 +138,12 @@ export class SeatingSolverStack extends Construct {
     });
     dataTable.grantReadWriteData(weddingsCrudFn);
 
-    // 10. Step Functions Express Workflow
+    // 9. AWS Step Functions — Synchronous Express Workflow
     const sfnLogGroup = new logs.LogGroup(this, "SeatingSfnLogs", {
       retention: logs.RetentionDays.ONE_WEEK,
       removalPolicy: cdk.RemovalPolicy.DESTROY,
     });
+
     const stateMachine = new sfn.StateMachine(this, "SeatingSolverWorkflow", {
       stateMachineType: sfn.StateMachineType.EXPRESS,
       definitionBody: sfn.DefinitionBody.fromFile(
@@ -164,12 +158,13 @@ export class SeatingSolverStack extends Construct {
       logs: { destination: sfnLogGroup, level: sfn.LogLevel.ALL },
       tracingEnabled: true,
     });
+
     validateFn.grantInvoke(stateMachine);
     rustSolverFn.grantInvoke(stateMachine);
     cpsatSolverFn.grantInvoke(stateMachine);
     rankFn.grantInvoke(stateMachine);
 
-    // 11. API Entry Lambda (triggers Step Functions)
+    // 10. HTTP API Entry Lambda (StartSyncExecution)
     const solveApiFn = new nodejs.NodejsFunction(this, "SolveApiEntryFn", {
       runtime: lambda.Runtime.NODEJS_24_X,
       architecture: lambda.Architecture.ARM_64,
@@ -179,7 +174,7 @@ export class SeatingSolverStack extends Construct {
     });
     stateMachine.grantStartSyncExecution(solveApiFn);
 
-    // 12. API Gateway HTTP API protected by Cognito JWT
+    // 11. Amazon API Gateway HTTP API protected by Cognito JWT Authorizer
     const httpApi = new apigwv2.HttpApi(this, "ShaadiHttpApi", {
       corsPreflight: {
         allowOrigins: ["*"],
@@ -193,17 +188,33 @@ export class SeatingSolverStack extends Construct {
         allowHeaders: ["Content-Type", "Authorization"],
       },
     });
+
     const jwtAuthorizer = new authorizers.HttpJwtAuthorizer(
       "CognitoJwtAuth",
       `https://cognito-idp.${region}.amazonaws.com/${props.userPoolId}`,
       { jwtAudience: [props.userPoolClientId] }
     );
-    const crudInt = new integrations.HttpLambdaIntegration("WeddingsCrudInt", weddingsCrudFn);
 
-    httpApi.addRoutes({ path: "/solve", methods: [apigwv2.HttpMethod.POST], integration: new integrations.HttpLambdaIntegration("SolveInt", solveApiFn), authorizer: jwtAuthorizer });
-    httpApi.addRoutes({ path: "/ai/parse-notes", methods: [apigwv2.HttpMethod.POST], integration: new integrations.HttpLambdaIntegration("AiParseInt", aiParseFn), authorizer: jwtAuthorizer });
-    httpApi.addRoutes({ path: "/weddings", methods: [apigwv2.HttpMethod.GET, apigwv2.HttpMethod.POST], integration: crudInt, authorizer: jwtAuthorizer });
-    httpApi.addRoutes({ path: "/weddings/{weddingId}", methods: [apigwv2.HttpMethod.GET, apigwv2.HttpMethod.DELETE], integration: crudInt, authorizer: jwtAuthorizer });
+    const crudIntegration = new integrations.HttpLambdaIntegration("WeddingsCrudInt", weddingsCrudFn);
+
+    httpApi.addRoutes({
+      path: "/solve",
+      methods: [apigwv2.HttpMethod.POST],
+      integration: new integrations.HttpLambdaIntegration("SolveInt", solveApiFn),
+      authorizer: jwtAuthorizer,
+    });
+    httpApi.addRoutes({
+      path: "/weddings",
+      methods: [apigwv2.HttpMethod.GET, apigwv2.HttpMethod.POST],
+      integration: crudIntegration,
+      authorizer: jwtAuthorizer,
+    });
+    httpApi.addRoutes({
+      path: "/weddings/{weddingId}",
+      methods: [apigwv2.HttpMethod.GET, apigwv2.HttpMethod.DELETE],
+      integration: crudIntegration,
+      authorizer: jwtAuthorizer,
+    });
 
     this.apiUrl = httpApi.apiEndpoint;
   }

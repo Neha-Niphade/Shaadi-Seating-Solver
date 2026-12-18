@@ -6,10 +6,12 @@ import type {
   RankedPlan,
   Relationship,
   SolveResponse,
+  TableDef,
 } from "../amplify/functions/shared/types";
 import sampleWedding from "../sample-data/wedding_400_guests.json";
 import { HallMap } from "./components/HallMap";
-import { parseWeddingNotes, runSolve, saveWedding } from "./lib/api";
+import { ManualDataPanel } from "./components/ManualDataPanel";
+import { runSolve, saveWedding } from "./lib/api";
 import { exportPlanToCsv, parseGuestsCsv } from "./lib/csvParser";
 
 interface AppProps {
@@ -18,7 +20,6 @@ interface AppProps {
   onSignOut?: () => void;
 }
 
-/** Builds a quick initial naive seating map so users can drag-and-drop immediately before clicking Solve. */
 function buildFallbackMap(hall: HallLayout, guests: Guest[]): Record<string, string[]> {
   const out: Record<string, string[]> = {};
   for (const t of hall.tables) out[t.id] = [];
@@ -35,34 +36,168 @@ function buildFallbackMap(hall: HallLayout, guests: Guest[]): Record<string, str
 
 export default function App({ cloudConnected, userEmail, onSignOut }: AppProps) {
   const [weddingId, setWeddingId] = useState<string>(sampleWedding.weddingId);
-  const [hall] = useState<HallLayout>(sampleWedding.hall as HallLayout);
+  const [hall, setHall] = useState<HallLayout>(sampleWedding.hall as HallLayout);
   const [guests, setGuests] = useState<Guest[]>(sampleWedding.guests as Guest[]);
   const [relationships, setRelationships] = useState<Relationship[]>(
     sampleWedding.relationships as Relationship[]
   );
 
-  // Active seating map & pinned tables for "Pin & Re-Solve"
   const [assignment, setAssignment] = useState<Record<string, string[]>>(() =>
     buildFallbackMap(sampleWedding.hall as HallLayout, sampleWedding.guests as Guest[])
   );
   const [pinnedTableIds, setPinnedTableIds] = useState<Set<string>>(new Set());
 
-  // Solve response state
   const [solveResp, setSolveResp] = useState<SolveResponse | null>(null);
   const [activePlanIdx, setActivePlanIdx] = useState<number>(0);
   const [solving, setSolving] = useState(false);
   const [statusMsg, setStatusMsg] = useState<string>("");
   const [errorMsg, setErrorMsg] = useState<string>("");
 
-  // Bedrock Hinglish note parser box
-  const [notesInput, setNotesInput] = useState(
-    "2009 mein Uncle Ramesh aur Uncle Suresh ka jhagda hua tha, Dadi Ji ko DJ se door rakho."
-  );
-  const [parsingNotes, setParsingNotes] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
-
   const activePlan: RankedPlan | null = solveResp?.topPlans[activePlanIdx] ?? null;
   const totalSeats = useMemo(() => hall.tables.reduce((s, t) => s + t.capacity, 0), [hall]);
+
+  // --- Manual Guest Handlers (keeps coupleWith links symmetric) ---
+  const handleAddGuest = (guest: Guest) => {
+    setGuests((prev) => {
+      const next = prev.map((g) =>
+        guest.coupleWith && g.id === guest.coupleWith ? { ...g, coupleWith: guest.id } : g
+      );
+      return [...next, guest];
+    });
+    setAssignment((prev) => {
+      const next: Record<string, string[]> = { ...prev };
+      const openTable = hall.tables.find((t) => (next[t.id] ?? []).length < t.capacity);
+      const targetId = openTable?.id ?? hall.tables[0]?.id;
+      if (targetId) next[targetId] = [...(next[targetId] ?? []), guest.id];
+      return next;
+    });
+    setStatusMsg(`Added guest "${guest.name}" (${guest.id}). Re-run solver to optimize.`);
+    setErrorMsg("");
+  };
+
+  const handleUpdateGuest = (updated: Guest, prevCoupleWith?: string | null) => {
+    setGuests((prev) =>
+      prev.map((g) => {
+        if (g.id === updated.id) return updated;
+        if (prevCoupleWith && prevCoupleWith !== updated.coupleWith && g.id === prevCoupleWith) {
+          return { ...g, coupleWith: null };
+        }
+        if (updated.coupleWith && g.id === updated.coupleWith) {
+          return { ...g, coupleWith: updated.id };
+        }
+        return g;
+      })
+    );
+    setStatusMsg(`Updated guest "${updated.name}" (${updated.id}). Re-run solver to optimize.`);
+    setErrorMsg("");
+  };
+
+  const handleDeleteGuest = (guestId: string) => {
+    setGuests((prev) =>
+      prev
+        .filter((g) => g.id !== guestId)
+        .map((g) => ({
+          ...g,
+          coupleWith: g.coupleWith === guestId ? null : g.coupleWith,
+          mustSitWith: g.mustSitWith === guestId ? null : g.mustSitWith,
+        }))
+    );
+    setRelationships((prev) => prev.filter((r) => r.a !== guestId && r.b !== guestId));
+    setAssignment((prev) => {
+      const next: Record<string, string[]> = {};
+      for (const [tId, ids] of Object.entries(prev)) {
+        next[tId] = ids.filter((id) => id !== guestId);
+      }
+      return next;
+    });
+    setStatusMsg(`Deleted guest ${guestId} and cleaned up their links/rules.`);
+    setErrorMsg("");
+  };
+
+  // --- Manual Rule / Grudge Handlers ---
+  const handleAddRelationship = (rel: Relationship) => {
+    setRelationships((prev) => [...prev, rel]);
+    setStatusMsg(`Added ${rel.type} rule. Re-run solver to apply.`);
+    setErrorMsg("");
+  };
+
+  const handleDeleteRelationship = (index: number) => {
+    setRelationships((prev) => prev.filter((_, i) => i !== index));
+    setStatusMsg("Removed rule.");
+    setErrorMsg("");
+  };
+
+  // --- Manual Table Handlers ---
+  const handleAddTable = (table: TableDef) => {
+    setHall((prev) => ({ ...prev, tables: [...prev.tables, table] }));
+    setAssignment((prev) => ({ ...prev, [table.id]: [] }));
+    setStatusMsg(`Added table ${table.id} (${table.capacity} seats).`);
+    setErrorMsg("");
+  };
+
+  const handleUpdateTable = (table: TableDef) => {
+    setHall((prev) => ({
+      ...prev,
+      tables: prev.tables.map((t) => (t.id === table.id ? table : t)),
+    }));
+    setStatusMsg(`Updated table ${table.id}.`);
+    setErrorMsg("");
+  };
+
+  const handleDeleteTable = (tableId: string) => {
+    if (hall.tables.length <= 1) {
+      setErrorMsg("At least one table must remain in the hall.");
+      return;
+    }
+    const remainingTables = hall.tables.filter((t) => t.id !== tableId);
+    setHall((prev) => ({ ...prev, tables: remainingTables }));
+    setPinnedTableIds((prev) => {
+      const next = new Set(prev);
+      next.delete(tableId);
+      return next;
+    });
+    setAssignment((prev) => {
+      const orphaned = prev[tableId] ?? [];
+      const next: Record<string, string[]> = {};
+      for (const t of remainingTables) next[t.id] = [...(prev[t.id] ?? [])];
+      for (const gid of orphaned) {
+        const spot = remainingTables.find((t) => next[t.id].length < t.capacity) ?? remainingTables[0];
+        next[spot.id].push(gid);
+      }
+      return next;
+    });
+    setStatusMsg(`Deleted table ${tableId}.`);
+    setErrorMsg("");
+  };
+
+  // --- Reset / Reload Helpers ---
+  const handleStartBlank = () => {
+    const emptyMap: Record<string, string[]> = {};
+    for (const t of hall.tables) emptyMap[t.id] = [];
+    setWeddingId(`custom-${Date.now()}`);
+    setGuests([]);
+    setRelationships([]);
+    setAssignment(emptyMap);
+    setPinnedTableIds(new Set());
+    setSolveResp(null);
+    setStatusMsg("Cleared all guests and rules. Add your own manually above.");
+    setErrorMsg("");
+  };
+
+  const handleLoadDemo = () => {
+    const demoHall = sampleWedding.hall as HallLayout;
+    const demoGuests = sampleWedding.guests as Guest[];
+    setWeddingId(sampleWedding.weddingId);
+    setHall(demoHall);
+    setGuests(demoGuests);
+    setRelationships(sampleWedding.relationships as Relationship[]);
+    setAssignment(buildFallbackMap(demoHall, demoGuests));
+    setPinnedTableIds(new Set());
+    setSolveResp(null);
+    setStatusMsg("Reloaded 400-guest demo wedding.");
+    setErrorMsg("");
+  };
 
   const handleTogglePin = (tableId: string) => {
     setPinnedTableIds((prev) => {
@@ -85,8 +220,16 @@ export default function App({ cloudConnected, userEmail, onSignOut }: AppProps) 
   };
 
   const handleGenerate = async (respectPins: boolean) => {
+    if (guests.length === 0) {
+      setErrorMsg("Add at least one guest before running the solver.");
+      return;
+    }
     setErrorMsg("");
-    setStatusMsg(respectPins ? "Re-solving unpinned tables via Step Functions..." : "Running 8 Rust SA + 1 OR-Tools CP-SAT workers in parallel...");
+    setStatusMsg(
+      respectPins
+        ? "Re-solving unpinned tables via Step Functions..."
+        : "Running 8 Rust SA + 1 OR-Tools CP-SAT workers in parallel..."
+    );
     setSolving(true);
     try {
       const pinnedTables: Record<string, string[]> = {};
@@ -117,49 +260,6 @@ export default function App({ cloudConnected, userEmail, onSignOut }: AppProps) 
     }
   };
 
-  const handleParseNotes = async () => {
-    setErrorMsg("");
-    setParsingNotes(true);
-    try {
-      const parsed = await parseWeddingNotes(
-        notesInput,
-        guests.map((g) => g.name)
-      );
-      const byName = new Map(guests.map((g) => [g.name.toLowerCase(), g]));
-      let addedRules = 0;
-      const newRels: Relationship[] = [];
-      for (const r of parsed.relationships ?? []) {
-        const ga = byName.get(r.aName.toLowerCase());
-        const gb = byName.get(r.bName.toLowerCase());
-        if (ga && gb && ga.id !== gb.id) {
-          newRels.push({ a: ga.id, b: gb.id, type: r.type, note: r.note });
-          addedRules++;
-        }
-      }
-      if (newRels.length) setRelationships((prev) => [...prev, ...newRels]);
-
-      let addedNeeds = 0;
-      if (parsed.needs?.length) {
-        const needMap = new Map(
-          parsed.needs.map((n) => [n.guestName.toLowerCase(), n.addNeeds])
-        );
-        setGuests((prev) =>
-          prev.map((g) => {
-            const extra = needMap.get(g.name.toLowerCase());
-            if (!extra?.length) return g;
-            addedNeeds++;
-            return { ...g, needs: Array.from(new Set([...g.needs, ...extra])) };
-          })
-        );
-      }
-      setStatusMsg(`Bedrock extracted ${addedRules} rule(s) and updated ${addedNeeds} guest need(s).`);
-    } catch (err) {
-      setErrorMsg(err instanceof Error ? err.message : "Bedrock note parsing failed");
-    } finally {
-      setParsingNotes(false);
-    }
-  };
-
   const handleCsvUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
@@ -177,7 +277,10 @@ export default function App({ cloudConnected, userEmail, onSignOut }: AppProps) 
           data: file,
         }).result;
       }
-      setStatusMsg(`Imported ${parsed.length} guests from ${file.name}${cloudConnected ? " (backed up to S3)" : ""}.`);
+      setStatusMsg(
+        `Imported ${parsed.length} guests from ${file.name}${cloudConnected ? " (backed up to S3)" : ""}.`
+      );
+      setErrorMsg("");
     } catch (err) {
       setErrorMsg(err instanceof Error ? err.message : "CSV upload failed");
     }
@@ -213,7 +316,6 @@ export default function App({ cloudConnected, userEmail, onSignOut }: AppProps) 
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100">
-      {/* Top Bar */}
       <header className="sticky top-0 z-20 border-b border-slate-800 bg-slate-950/90 backdrop-blur px-5 py-3 flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-lg font-bold tracking-tight text-white">
@@ -273,8 +375,7 @@ export default function App({ cloudConnected, userEmail, onSignOut }: AppProps) 
         </div>
       </header>
 
-      <main className="mx-auto max-w-[1440px] p-5 space-y-5">
-        {/* Status / Errors */}
+      <main className="mx-auto max-w-360 p-5 space-y-5">
         {errorMsg && (
           <div className="rounded-lg border border-rose-500/60 bg-rose-950/50 px-4 py-2 text-sm text-rose-200">
             {errorMsg}
@@ -286,27 +387,22 @@ export default function App({ cloudConnected, userEmail, onSignOut }: AppProps) 
           </div>
         )}
 
-        {/* Hinglish Conflict Note Extractor (Amazon Bedrock Nova Micro) */}
-        <section className="rounded-xl border border-slate-800 bg-slate-900/70 p-4 flex flex-col md:flex-row gap-3 items-stretch md:items-end">
-          <div className="flex-1">
-            <label className="block text-xs font-semibold text-slate-300 mb-1">
-              Hinglish Family Notes → Rules (Amazon Bedrock Nova Micro)
-            </label>
-            <textarea
-              value={notesInput}
-              onChange={(e) => setNotesInput(e.target.value)}
-              rows={2}
-              className="w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-slate-100 focus:border-indigo-500 focus:outline-none"
-            />
-          </div>
-          <button
-            disabled={parsingNotes || !cloudConnected}
-            onClick={handleParseNotes}
-            className="rounded-lg bg-fuchsia-600 px-4 py-2 text-xs font-semibold text-white hover:bg-fuchsia-500 disabled:opacity-40 whitespace-nowrap"
-          >
-            {parsingNotes ? "Extracting..." : "Extract Rules with AI"}
-          </button>
-        </section>
+        {/* 100% Manual Data Entry Panel (Zero AI) */}
+        <ManualDataPanel
+          hall={hall}
+          guests={guests}
+          relationships={relationships}
+          onAddGuest={handleAddGuest}
+          onUpdateGuest={handleUpdateGuest}
+          onDeleteGuest={handleDeleteGuest}
+          onAddRelationship={handleAddRelationship}
+          onDeleteRelationship={handleDeleteRelationship}
+          onAddTable={handleAddTable}
+          onUpdateTable={handleUpdateTable}
+          onDeleteTable={handleDeleteTable}
+          onStartBlank={handleStartBlank}
+          onLoadDemo={handleLoadDemo}
+        />
 
         {/* Top-3 Champion Plans Ribbon */}
         {solveResp && (
@@ -334,14 +430,11 @@ export default function App({ cloudConnected, userEmail, onSignOut }: AppProps) 
                     </span>
                   </div>
                   <div className="text-base font-bold text-white">{plan.title}</div>
-                  <p className="text-xs text-slate-300 mt-1">
-                    {plan.aiSummary ?? plan.tagline}
-                  </p>
+                  <p className="text-xs text-slate-300 mt-1">{plan.tagline}</p>
                 </button>
               ))}
             </div>
 
-            {/* Peace Proof & Solver Telemetry */}
             {activePlan && (
               <div className="rounded-xl border border-slate-800 bg-slate-900/50 p-4 flex flex-wrap justify-between gap-4">
                 <div>
