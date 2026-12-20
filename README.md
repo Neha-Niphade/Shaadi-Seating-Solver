@@ -1,4 +1,4 @@
-# Wedding Seating Optimizer 🎯
+# Wedding Seating Optimizer 🎯..
 
 **An AWS-powered intelligent wedding seating arrangement system using parallel optimization, constraint solving, and serverless computing.**
 
